@@ -1,0 +1,597 @@
+[[dialogue]]
+speaker = "unk"
+original = "新星寮でクリスマスパーティーを開催すると聞いて、それを手伝いたいとマムへ申し出たメイプル。"
+translation = "신성 기숙사에서 크리스마스 파티를 개최한다는 소식을 듣고, 그걸 돕고 싶다고 마무에게 청한 메이플."
+
+[[dialogue]]
+speaker_original = "メイプル"
+speaker_translation = "메이플"
+original = "「マム……どうでしょうか！？」"
+translation = "「마무…… 어떤가요!?」"
+
+[[dialogue]]
+speaker_original = "マハムート"
+speaker_translation = "마하무트"
+original = "「ふむ……まあ、クリスマスフォームの起動のきっかけ作りとしては一理あるわね」"
+translation = "「흠…… 뭐, 크리스마스 폼의 기동 계기를 만드는 것으로는 일리가 있네」"
+
+[[dialogue]]
+speaker_original = "マハムート"
+speaker_translation = "마하무트"
+original = "「だけど、あなたはそもそも新星寮の寮生ではないじゃない」"
+translation = "「하지만, 너는 애초에 신성 기숙사의 기숙사생이 아니잖아」"
+
+[[dialogue]]
+speaker = "unk"
+original = "そう言って、マムはトワ先生の方へ視線を向けて問いかける。"
+translation = "그렇게 말하고, 마무는 토와 선생님 쪽으로 시선을 돌려 질문한다."
+
+[[dialogue]]
+speaker_original = "マハムート"
+speaker_translation = "마하무트"
+original = "「確か……メイプルは、トワ先生のご自宅に居候しているんでしたよね？」"
+translation = "「분명…… 메이플은 토와 선생님의 댁에 얹혀살고 있었죠?」"
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「あ、うん！\u3000メイプルちゃんとは一緒に住んでるよ」"
+translation = "「아, 응! 메이플짱이랑은 같이 살고 있어」"
+
+[[dialogue]]
+speaker_original = "メイプル"
+speaker_translation = "메이플"
+original = "「でも、せっかくこうして一緒にクリスマスフォームをもらったわけですし！」"
+translation = "「하지만 이렇게 어렵사리 같이 크리스마스 폼을 받았고요!」"
+
+[[dialogue]]
+speaker_original = "メイプル"
+speaker_translation = "메이플"
+original = "「それに、新星寮にはクラスメイトのアナやリーリアも住んでるので！\u3000手伝っちゃダメでしょうか！？」"
+translation = "「게다가 신성 기숙사에는 반 친구인 아나나 리리아도 살고 있으니까! 도와주면 안 될까요!?」"
+
+[[dialogue]]
+speaker_original = "マハムート"
+speaker_translation = "마하무트"
+original = "「……やれやれ、仕方ないわね」"
+translation = "「……이런이런, 어쩔 수 없네」"
+
+[[dialogue]]
+speaker_original = "マハムート"
+speaker_translation = "마하무트"
+original = "「わかったわ。そこまで言うなら、特別に許可してあげる」"
+translation = "「알았어. 거기까지 말한다면 특별히 허가해 줄게」"
+
+[[dialogue]]
+speaker_original = "メイプル"
+speaker_translation = "메이플"
+original = "「やった！\u3000マム、ありがとうございます！」"
+translation = "「해냈다! 마무, 감사합니다!」"
+
+[[dialogue]]
+speaker_original = "マハムート"
+speaker_translation = "마하무트"
+original = "「ただし――手伝うというなら、最後までちゃんと責任を持ってやり切ること。いいわね？」"
+translation = "「단――돕는다고 한다면 끝까지 확실히 책임감을 갖고 끝마칠 것. 알겠지?」"
+
+[[dialogue]]
+speaker_original = "メイプル"
+speaker_translation = "메이플"
+original = "「はい！\u3000じゃなかった――イエス・マム！」"
+translation = "「네! 가 아니라――예스 마무!」"
+
+[[dialogue]]
+speaker = "unk"
+original = "マム、俺も手伝いましょうか？"
+translation = "마무, 나도 도울까요?"
+
+[[dialogue]]
+speaker_original = "マハムート"
+speaker_translation = "마하무트"
+original = "「いいえ、会長。アナから聞いているけれど……今回は両学園合同のクリスマスパーティーの方も、力を入れて取り組む予定なんでしょう？」"
+translation = "「아니요, 회장. 아나한테 들었는데…… 이번에는 양 학원 합동 크리스마스 파티 쪽도 힘을 써서 임할 예정이죠?」"
+
+[[dialogue]]
+speaker_original = "マハムート"
+speaker_translation = "마하무트"
+original = "「なら、新星寮の方は寮長である私がやるわ。だから、あなたはそっちに集中なさい」"
+translation = "「그러면 신성 기숙사 쪽은 기숙사장인 내가 할게. 그러니까 당신은 그쪽에 집중하세요」"
+
+[[dialogue]]
+speaker_original = "メイプル"
+speaker_translation = "메이플"
+original = "「お兄ちゃん！\u3000だったらあたしが、お兄ちゃんの代わりに頑張るよ！」"
+translation = "「오빠! 그렇다면 내가 오빠 대신에 힘낼게!」"
+
+[[dialogue]]
+speaker = "unk"
+original = "メイプルはそこでビシッと決めポーズをしながら、仰々しい口調に代わって告げる。"
+translation = "메이플은 거기서 딱 결정 포즈를 취하면서, 과장된 말투로 바꾸어 고한다."
+
+[[dialogue]]
+speaker_original = "メイプル"
+speaker_translation = "메이플"
+original = "「フッフッフ……何故ならば、我は魔王クロトと並び立ちし、『妹魔王』のメイプル！」"
+translation = "「훠훠훠…… 왜냐하면 나는 마왕 쿠로토와 나란히 선 『여동생 마왕』 메이플!」"
+
+[[dialogue]]
+speaker_original = "メイプル"
+speaker_translation = "메이플"
+original = "「故に我がお兄ちゃんよ！\u3000ここは我に任せて、先に行くがいい！」"
+translation = "「고로 나의 오빠여! 여기는 나에게 맡기고 먼저 가라!」"
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「メイプルちゃん、その言い方だとちょっと失敗しそうな雰囲気が……」"
+translation = "「메이플짱, 그 말투라면 약간 실패할 것 같은 분위기가……」"
+
+[[dialogue]]
+speaker_original = "メイプル"
+speaker_translation = "메이플"
+original = "「――え？\u3000なんかダメだった？」"
+translation = "「――에? 왠지 안 됐어?」"
+
+[[dialogue]]
+speaker = "unk"
+original = "俺は苦笑しつつも、メイプルに頷いてみせる。"
+translation = "나는 쓴웃음을 지으면서도 메이플에게 고개를 끄덕여 보인다."
+
+[[dialogue]]
+speaker = "unk"
+original = "わかった。俺の代わりにメイプルに任せるよ"
+translation = "알았어. 나 대신 메이플에게 맡길게"
+
+[[dialogue]]
+speaker_original = "メイプル"
+speaker_translation = "메이플"
+original = "「うんっ！\u3000任せて、お兄ちゃん♪」"
+translation = "「응! 맡겨줘, 오빠♪」"
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「あの～、マハムートちゃん、いいかな……？」"
+translation = "「저기~, 마하무트짱, 괜찮을까……?」"
+
+[[dialogue]]
+speaker_original = "マハムート"
+speaker_translation = "마하무트"
+original = "「はい、なんでしょうか」"
+translation = "「네, 무슨 일이신가요」"
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「えっと、よければなんだけど……わたしも、メイプルちゃんと一緒に、クリスマスパーティーを手伝ってもいいかな……？」"
+translation = "「저기, 괜찮다면 말인데…… 나도 메이플짱이랑 같이 크리스마스 파티를 도와줘도 될까……?」"
+
+[[dialogue]]
+speaker_original = "マハムート"
+speaker_translation = "마하무트"
+original = "「ええ、もちろん。先生のお力を借りられるなら、こちらとしても助かります」"
+translation = "「네, 물론이죠. 선생님의 힘을 빌릴 수 있다면 저희로서도 도움이 됩니다」"
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「本当？\u3000ありがとう♪」"
+translation = "「정말? 고마워♪」"
+
+[[dialogue]]
+speaker_original = "マハムート"
+speaker_translation = "마하무트"
+original = "「いえ。先生もクリスマスフォームを起動させるきっかけになるかもしれませんし」"
+translation = "「아니요. 선생님도 크리스마스 폼을 기동시키는 계기가 될지도 모르니까요」"
+
+[[dialogue]]
+speaker_original = "ヒルディオーネ"
+speaker_translation = "힐디오네"
+original = "「――ふふっ、どうやら話はまとまったようですわね」"
+translation = "「――후후, 아무래도 이야기는 정리된 모양이군요」"
+
+[[dialogue]]
+speaker = "unk"
+original = "横でこれまでのやり取りを見ていたヒルディオーネ先輩が、不敵な笑みを浮かべながら言う。"
+translation = "옆에서 지금까지의 주고받음을 보고 있던 힐디요네 선배가 불적한 미소를 지으며 말한다."
+
+[[dialogue]]
+speaker_original = "ヒルディオーネ"
+speaker_translation = "힐디오네"
+original = "「それではマム、どんなパーティーになるか、クリスマスイブの夜を楽しみにしておりますわよ♪」"
+translation = "「그러면 마무, 어떤 파티가 될지 크리스마스 이브 밤을 기대하고 있겠어요♪」"
+
+[[dialogue]]
+speaker_original = "マハムート"
+speaker_translation = "마하무트"
+original = "「ええ、ヒルディオーネ。畏怖をもって期待してなさい」"
+translation = "「그래, 힐디요네. 외포를 가지고 기대하고 있으렴」"
+
+[[dialogue]]
+speaker = "unk"
+original = "こうしてメイプルやトワ先生は、マムと共に新星寮のクリスマスパーティーを手伝うことになるのだった。"
+translation = "그리하여 메이플과 토와 선생님은 마무와 함께 신성 기숙사의 크리스마스 파티를 돕게 되는 것이었다."
+
+[[dialogue]]
+speaker = "unk"
+original = "翌日の放課後。"
+translation = "다음 날 방과 후."
+
+[[dialogue]]
+speaker = "unk"
+original = "トワ先生とメイプルは２人で一緒に新星寮を訪れていた。"
+translation = "토와 선생님과 메이플은 둘이서 함께 신성 기숙사를 방문해 있었다."
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「時間より早めに来たから、まだ他の子は来てない感じかな？」"
+translation = "「시간보다 일찍 왔으니까 아직 다른 아이는 안 온 느낌일까?」"
+
+[[dialogue]]
+speaker_original = "メイプル"
+speaker_translation = "메이플"
+original = "「あっ、ＤＩＳＣにもうすぐ来るってメッセージがあったよ！」"
+translation = "「앗, DISC에 곧 도착한다는 메시지가 있었어!」"
+
+[[dialogue]]
+speaker = "unk"
+original = "２人がロビーで待っていると、そこへ間もなくやって来たのは――"
+translation = "두 사람이 로비에서 기다리고 있자, 거기로 이내 찾아온 것은――"
+
+[[dialogue]]
+speaker_original = "リーリア"
+speaker_translation = "릴리아"
+original = "「メイプルちゃん、トワちゃん先生～♪\u3000お疲れマジカルで～す☆」"
+translation = "「메이플짱, 토와 선생님~♪ 수고 매지컬입니다~☆」"
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「リーリアちゃん、お疲れ様～♪」"
+translation = "「리리아짱, 수고했어~♪」"
+
+[[dialogue]]
+speaker_original = "リーリア"
+speaker_translation = "릴리아"
+original = "「新星寮のメンバーとして、私もクリスマスパーティーをカラフルに彩っちゃいますので、よろしくお願いしますね～☆」"
+translation = "「신성 기숙사 멤버로서 저도 크리스마스 파티를 컬러풀하게 채워버릴 테니까 잘 부탁드려요~☆」"
+
+[[dialogue]]
+speaker = "unk"
+original = "ネビュラ所属の魔女であり、新星学園に通う１年生の『<ruby>渋谷<rt>しぶたに</rt></ruby>リーリア』。"
+translation = ""
+
+[[dialogue]]
+speaker_original = "メイプル"
+speaker_translation = "메이플"
+original = "「今日から気合入れて、一緒に頑張っていこうね、リーリア！」"
+translation = "「오늘부터 기합 넣고 함께 힘내보자, 리리아!」"
+
+[[dialogue]]
+speaker_original = "リーリア"
+speaker_translation = "릴리아"
+original = "「うん♪\u3000アナちゃんが星徒会主催のクリスマスパーティーで忙しくて参加できない分、こっちは私たちで盛り上げちゃおう☆」"
+translation = "「응♪ 아나짱이 성도회 주최 크리스마스 파티 때문에 바빠서 참가하지 못하는 만큼, 이쪽은 우리가 흥겹게 만들어버리자☆」"
+
+[[dialogue]]
+speaker = "unk"
+original = "ちなみにメイプルとリーリアは、この場に不在のアナと共に、学園で同じクラスだったりする。"
+translation = "참고로 메이플과 리리아는 이 자리에 부재한 아나와 함께 학원에서 같은 반이기도 하다."
+
+[[dialogue]]
+speaker_original = "イクシリオン"
+speaker_translation = "익실리온"
+original = "「みなさん、お待たせしました」"
+translation = "「여러분, 오래 기다리셨습니다」"
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「あっ！\u3000イクシーちゃん♪\u3000お疲れ様～！」"
+translation = "「앗! 익시짱♪ 수고했어~!」"
+
+[[dialogue]]
+speaker_original = "イクシリオン"
+speaker_translation = "익실리온"
+original = "「トワ先生！\u3000バレンタインの時みたいに、またご一緒できて嬉しいです♪」"
+translation = "「토와 선생님! 발렌타인 때처럼 다시 함께할 수 있어서 기뻐요♪」"
+
+[[dialogue]]
+speaker = "unk"
+original = "続いてのメンバーは、新星寮所属、新星学園１年生の天使『イクシリオン』。"
+translation = "이어서 들어온 멤버는 신성 기숙사 소속, 신성학원 1학년 천사 『익실리온』."
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「わたしもだよ～♪\u3000今日からよろしくね！」"
+translation = "「나도야~♪ 오늘부터 잘 부탁해!」"
+
+[[dialogue]]
+speaker = "unk"
+original = "トワ先生と挨拶を交わした後、イクシリオンはメイプルの方を向いて言う。"
+translation = "토와 선생님과 인사를 나눈 후, 익실리온은 메이플 쪽을 향해 말한다."
+
+[[dialogue]]
+speaker_original = "イクシリオン"
+speaker_translation = "익실리온"
+original = "「メイプルさんも、どうぞよろしくお願いします」"
+translation = "「메이플 씨도 부디 잘 부탁드립니다」"
+
+[[dialogue]]
+speaker_original = "メイプル"
+speaker_translation = "메이플"
+original = "「うん！\u3000イクシリオンとは今まで深く接する機会が無かったけど、これを機に絆を深められたら嬉しいな！」"
+translation = "「응! 익실리온과는 지금까지 깊게 접할 기회가 없었지만, 이걸 계기로 인연을 깊게 만들 수 있다면 기쁘겠어!」"
+
+[[dialogue]]
+speaker_original = "イクシリオン"
+speaker_translation = "익실리온"
+original = "「そうですね。私としても是非、仲良くして頂けると嬉しいです♪」"
+translation = "「그렇네요. 저로서도 부디 사이좋게 지내주신다면 기쁘겠습니다♪」"
+
+[[dialogue]]
+speaker = "unk"
+original = "メイプルとイクシリオンは共に笑顔で握手を交わし合う。"
+translation = "메이플과 익실리온은 함께 미소를 지으며 악수를 나눈다."
+
+[[dialogue]]
+speaker_original = "マハムート"
+speaker_translation = "마하무트"
+original = "「もう集まってきているみたいね」"
+translation = "「벌써 모여 있는 모양이네」"
+
+[[dialogue]]
+speaker_original = "メイプル"
+speaker_translation = "메이플"
+original = "「あっ、マム！\u3000お疲れ様です♪」"
+translation = "「앗, 마무! 수고하십니다♪」"
+
+[[dialogue]]
+speaker_original = "マハムート"
+speaker_translation = "마하무트"
+original = "「ええ。まだ他に来ていないのは――」"
+translation = "「그래. 아직 오지 않은 건――」"
+
+[[dialogue]]
+speaker_original = "セシア"
+speaker_translation = "세시아"
+original = "「マム～♪」"
+translation = "「마무~♪」"
+
+[[dialogue]]
+speaker = "unk"
+original = "そう言って、マハムートへ駆け寄って来て、甘えるように抱き着く小さな天使が１人。"
+translation = "그렇게 말하며 마하무트에게 달려와 어리광 부리듯 안겨드는 작은 천사가 한 명."
+
+[[dialogue]]
+speaker_original = "セシア"
+speaker_translation = "세시아"
+original = "「わたくしも新星寮に住んでいる者として、マムのお手伝いをするわ♪」"
+translation = "「저도 신성 기숙사에 살고 있는 자로서 마무의 심부름을 하겠어요♪」"
+
+[[dialogue]]
+speaker = "unk"
+original = "流星学園附属校の１年生だが、マハムートを『ママ』のように慕い、新星寮に住むようになった守護天使『セシア』だ。"
+translation = "유성학원 부속교 1학년이지만 마하무트를 『엄마』처럼 따르며 신성 기숙사에 살게 된 수호천사 『세시아』다."
+
+[[dialogue]]
+speaker_original = "マハムート"
+speaker_translation = "마하무트"
+original = "「セシア。手伝うのはいいけど、子供のように甘え過ぎないで、しっかりとね」"
+translation = "「세시아. 돕는 건 좋은데 아이처럼 너무 어리광 부리지 말고 확실히 하렴」"
+
+[[dialogue]]
+speaker_original = "セシア"
+speaker_translation = "세시아"
+original = "「は～い♪\u3000わかったわ。マムに褒めてもらえるように頑張るわ！」"
+translation = "「네~♪ 알겠어요. 마무에게 칭찬받을 수 있도록 힘낼게요!」"
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「セシアちゃん、こんにちは～♪」"
+translation = "「세시아짱, 안녕~♪」"
+
+[[dialogue]]
+speaker_original = "セシア"
+speaker_translation = "세시아"
+original = "「あっ、先生、こんにちは♪\u3000参加することは、リーリアから聞いていたわ」"
+translation = "「앗, 선생님, 안녕♪ 참가한다는 건 리리아한테 들었어요」"
+
+[[dialogue]]
+speaker_original = "メイプル"
+speaker_translation = "메이플"
+original = "「セシア、あたしのこともよろしくね！」"
+translation = "「세시아, 나도 잘 부탁해!」"
+
+[[dialogue]]
+speaker_original = "セシア"
+speaker_translation = "세시아"
+original = "「ええ、メイプル。クリスマスを仲良く楽しみましょう♪」"
+translation = "「그래, 메이플. 크리스마스를 사이좋게 즐겨보자♪」"
+
+[[dialogue]]
+speaker_original = "？？？"
+speaker_translation = "？？？"
+original = "「ゆーっゆっゆっゆ♪」"
+translation = "「유~쯧유쯧유쯧♪」"
+
+[[dialogue]]
+speaker_original = "メイプル"
+speaker_translation = "메이플"
+original = "「ハッ……！？\u3000この特徴的な笑い方は……！」"
+translation = "「흣……!? 이 특징적인 웃음소리는……!」"
+
+[[dialogue]]
+speaker_original = "ジャクリーヌ"
+speaker_translation = "자클린"
+original = "「新星寮でメンバーを集めるなら、マムに次ぐ『ナンバー２』である余のことも、忘れてもらっては困るゆ！」"
+translation = "「신성 기숙사에서 멤버를 모은다면 마무에 이은 『넘버 2』인 짐의 것도 잊으시면 곤란하다 유!」"
+
+[[dialogue]]
+speaker_original = "メイプル"
+speaker_translation = "메이플"
+original = "「出た！\u3000ハロウィンの幽霊、ジャクリーヌ！」"
+translation = "「나왔다! 할로윈의 유령, 자클린!」"
+
+[[dialogue]]
+speaker_original = "ジャクリーヌ"
+speaker_translation = "자클린"
+original = "「ん？\u3000お前、誰だゆ？」"
+translation = "「응? 너, 누구냐 유?」"
+
+[[dialogue]]
+speaker_original = "メイプル"
+speaker_translation = "메이플"
+original = "「あたしのこと、知られてない！？\u3000同級生のメイプル・モノクラウンだよ！」"
+translation = "「나를 몰라본다고!? 같은 반 친구인 메이플 모노크라운이야!」"
+
+[[dialogue]]
+speaker_original = "ジャクリーヌ"
+speaker_translation = "자클린"
+original = "「メイプル……それは甘そうなお菓子みたいに、なかなかいい名前だゆ♪」"
+translation = "「메이플…… 그건 달콤할 것 같은 과자처럼 제법 좋은 이름이다 유♪」"
+
+[[dialogue]]
+speaker = "unk"
+original = "新星学園１年生、魔族の『ジャクリーヌ・オー・ランタン』。かの有名なハロウィンの幽霊『ジャック・オー・ランタン』の娘である。"
+translation = "신성학원 1학년, 마족인 『자클린 오 란탄』. 그 유명한 할로윈의 유령 『잭 오 란탄』의 딸이다."
+
+[[dialogue]]
+speaker_original = "マハムート"
+speaker_translation = "마하무트"
+original = "「ジャクリーヌ……私はあなたがナンバー２とは、認めた覚えがないのだけれど？」"
+translation = "「자클린…… 나는 네가 넘버 2라고 인정한 기억이 없는데?」"
+
+[[dialogue]]
+speaker_original = "ジャクリーヌ"
+speaker_translation = "자클린"
+original = "「いやいや、マム～。そんなつれないこと仰らずに～♪」"
+translation = "「이냐이냐, 마무~. 그런 야박한 말씀 하지 마시고~♪」"
+
+[[dialogue]]
+speaker = "unk"
+original = "ジャクリーヌは揉み手をしながら、マハムートに擦り寄る。"
+translation = "자클린은 손을 비비면서 마하무트에게 비벼댄다."
+
+[[dialogue]]
+speaker_original = "マハムート"
+speaker_translation = "마하무트"
+original = "「ちょっ……近い近い……！\u3000畏怖が足りてないわよ、あなた」"
+translation = "「잠깐…… 가까워 가까워……! 외포가 부족하다고, 너」"
+
+[[dialogue]]
+speaker_original = "ジャクリーヌ"
+speaker_translation = "자클린"
+original = "「今回のクリスマスパーティーの準備に辺り、是非、余の貢献を見て判断して欲しいですゆ♪」"
+translation = "「이번 크리스마스 파티 준비에 있어, 부디 짐의 공헌을 보고 판단해 주었으면 좋겠다유♪」"
+
+[[dialogue]]
+speaker_original = "ジャクリーヌ"
+speaker_translation = "자클린"
+original = "「そして必ずや、ナンバー２――すなわち新星寮の『次期寮長』に相応しい存在であることを証明してみせますゆ！」"
+translation = "「그리고 반드시 넘버 2――즉 신성 기숙사의 『차기 기숙사장』에 어울리는 존재임을 증명해 보이겠다 유!」"
+
+[[dialogue]]
+speaker_original = "マハムート"
+speaker_translation = "마하무트"
+original = "「ん？\u3000待ちなさい。その話は何気に初耳なんだけど……？」"
+translation = "「응? 기다려봐. 그 이야기는 은근히 처음 듣는 소리인데……?」"
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「ジャクリーヌちゃんが次期寮長に……！\u3000それは素晴らしい目標だね♪」"
+translation = "「자클린짱이 차기 기숙사장에……! 그거 훌륭한 목표네♪」"
+
+[[dialogue]]
+speaker_original = "ジャクリーヌ"
+speaker_translation = "자클린"
+original = "「ゆふふん♪\u3000ナンバー２として当然ゆ！」"
+translation = "「유후흥♪ 넘버 2로서 당연하다 유!」"
+
+[[dialogue]]
+speaker_original = "セシア"
+speaker_translation = "세시아"
+original = "「じ～っ……」"
+translation = "「빤~히……」"
+
+[[dialogue]]
+speaker_original = "ジャクリーヌ"
+speaker_translation = "자클린"
+original = "「って、セシア、余をじっと見てどうしたんだゆ？」"
+translation = "「이봐, 세시아, 짐을 빤히 보고 무슨 일이냐 유?」"
+
+[[dialogue]]
+speaker_original = "イクシリオン"
+speaker_translation = "익실리온"
+original = "「これは……セシアさんの『ママ判定』ですね！」"
+translation = "「이건…… 세시아 씨의 『엄마 판정』이네요!」"
+
+[[dialogue]]
+speaker_original = "セシア"
+speaker_translation = "세시아"
+original = "「……う～ん。残念ながら、ジャクリーヌ。あなたがマムのような『ママ』になるには、大分道のりが遠そうね……」"
+translation = "「……으~음. 안타깝지만, 자클린. 네가 마무 같은 『엄마』가 되기에는 제법 먼 길인 것 같네……」"
+
+[[dialogue]]
+speaker_original = "ジャクリーヌ"
+speaker_translation = "자클린"
+original = "「ひょっとして余、ディスられてゆ！？」"
+translation = "「혹시 짐, 디스당하고 있는 거냐 유!?」"
+
+[[dialogue]]
+speaker_original = "リーリア"
+speaker_translation = "릴리아"
+original = "「まあ、そうなりますよね～」"
+translation = "「뭐, 그렇게 되겠죠~」"
+
+[[dialogue]]
+speaker_original = "ジャクリーヌ"
+speaker_translation = "자클린"
+original = "「どういう意味だゆ！？\u3000というか、そもそも寮長はママでないとダメなのかゆ！？」"
+translation = "「무슨 의미냐 유!? 그보다 애초에 기숙사장은 엄마가 아니면 안 되는 거냐 유!?」"
+
+[[dialogue]]
+speaker_original = "マハムート"
+speaker_translation = "마하무트"
+original = "「まあ……ジャクリーヌの話は一旦忘れるとして」"
+translation = "「뭐…… 자클린 이야기는 일단 잊어버리기로 하고」"
+
+[[dialogue]]
+speaker_original = "ジャクリーヌ"
+speaker_translation = "자클린"
+original = "「マム！？\u3000忘れられると困りますゆ！」"
+translation = "「마무!? 잊혀지면 곤란하다 유!」"
+
+[[dialogue]]
+speaker_original = "マハムート"
+speaker_translation = "마하무트"
+original = "「――とりあえず、新星寮のクリスマスパーティーは、ここに集まった７人を実行メンバーとして準備を進めていくことになるわ」"
+translation = "「――우선 신성 기숙사의 크리스마스 파티는 여기 모인 7명을 실행 멤버로서 준비를 진행해 나가게 될 거야」"
+
+[[dialogue]]
+speaker_original = "マハムート"
+speaker_translation = "마하무트"
+original = "「やるからには全員、しっかりと頼むわよ」"
+translation = "「하는 이상 전원 확실히 부탁할게」"
+
+[[dialogue]]
+speaker_original = "セシア"
+speaker_translation = "세시아"
+original = "「は～い♪」"
+translation = "「네~♪」"
+
+[[dialogue]]
+speaker_original = "リーリア"
+speaker_translation = "릴리아"
+original = "「イエス・マム☆」"
+translation = "「예스 마무☆」"
+
+[[dialogue]]
+speaker = "unk"
+original = "こうしてメンバーが集い、クリスマスパーティーに向けての第１回会議が行われることになるのだった。"
+translation = "그리하여 멤버가 모이고 크리스마스 파티를 향한 제1회 회의가 열리게 되는 것이었다."
+

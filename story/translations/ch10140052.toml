@@ -1,0 +1,387 @@
+[[dialogue]]
+speaker = "unk"
+original = "第２話,トワ先生とマム,P"
+translation = "제2화, 토와 선생님과 마무, P"
+
+[[dialogue]]
+speaker = "unk"
+original = "その日、トワはマハムートに呼ばれ、１人で新星寮へと足を運んでいた。"
+translation = "그날, 토와는 마하무트에게 불려가, 혼자서 신성 기숙사로 발걸음을 옮기고 있었다."
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「<b>マム</b>ちゃん、お待たせ～♪」"
+translation = "「<b>마무</b>짱, 오래 기다렸지~♪」"
+
+[[dialogue]]
+speaker_original = "マハムート"
+speaker_translation = "마하무트"
+original = "「トワ先生、わざわざご足労頂きありがとうございます」"
+translation = "「토와 선생님, 일부러 걸음해주셔서 감사합니다」"
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「ううん、大丈夫だよ♪\u3000生徒の進路相談に乗るのは、先生の役目だからね！」"
+translation = "「으응, 괜찮아♪ 학생의 진로 상담을 해주는 건, 선생님의 역할이니까!」"
+
+[[dialogue]]
+speaker_original = "マハムート"
+speaker_translation = "마하무트"
+original = "「ありがとうございます。それで、この前ご相談した、魔界に教育機関を作りたいという話についてなのですが……」"
+translation = "「감사합니다. 그래서, 지난번에 상담드렸던, 마계에 교육 기관을 만들고 싶다는 건에 대해서 말입니다만……」"
+
+[[dialogue]]
+speaker_original = "セシア"
+speaker_translation = "세시아"
+original = "「あっ！\u3000マム～♪\u3000ただいま～♪」"
+translation = "「앗! 마무~♪ 다녀왔어~♪」"
+
+[[dialogue]]
+speaker_original = "マハムート"
+speaker_translation = "마하무트"
+original = "「あら、セシア。おかえりなさい」"
+translation = "「어머, 세시아. 다녀왔니」"
+
+[[dialogue]]
+speaker_original = "セシア"
+speaker_translation = "세시아"
+original = "「セシアね、今日も学園で頑張って学んできたの～♪\u3000褒めて褒めて～♪」"
+translation = "「세시아는 말이지, 오늘도 학원에서 열심히 배우고 왔어~♪ 칭찬해 줘 칭찬해 줘~♪」"
+
+[[dialogue]]
+speaker_original = "マハムート"
+speaker_translation = "마하무트"
+original = "「やれやれ。先生と話し中なのに、仕方ないわね……ちょっとだけよ」"
+translation = "「이런이런. 선생님과 대화 중인데, 어쩔 수 없네…… 조금만이야」"
+
+[[dialogue]]
+speaker = "unk"
+original = "パタパタと駆け寄ってくるセシアの頭を、マハムートは撫でる。"
+translation = "다다다 달려오는 세시아의 머리를, 마하무트는 쓰다듬는다."
+
+[[dialogue]]
+speaker_original = "セシア"
+speaker_translation = "세시아"
+original = "「えへへ～♪」"
+translation = "「에헤헤~♪」"
+
+[[dialogue]]
+speaker_original = "セシア"
+speaker_translation = "세시아"
+original = "「――と、先生もこんにちは♪\u3000お話し中なのに、ごめんなさい」"
+translation = "「――아, 선생님도 안녕하세요♪ 이야기 중이신데, 죄송해요」"
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「セシアちゃん、こんにちは♪」"
+translation = "「세시아짱, 안녕♪」"
+
+[[dialogue]]
+speaker_original = "セシア"
+speaker_translation = "세시아"
+original = "「マムと先生は最近、クリスマスフォームの訓練だったり、２人で仲良くしているところをよく見かけるわね♪」"
+translation = "「마무랑 선생님은 요즘, 크리스마스 폼 훈련이라든가, 둘이서 사이좋게 지내는 모습을 자주 보게 되네♪」"
+
+[[dialogue]]
+speaker_original = "マハムート"
+speaker_translation = "마하무트"
+original = "「ん……ま、まあね……」"
+translation = "「음…… 뭐, 그렇네……」"
+
+[[dialogue]]
+speaker = "unk"
+original = "少し照れたような反応を見せるマハムート。"
+translation = "조금 수줍어하는 듯한 반응을 보이는 마하무트."
+
+[[dialogue]]
+speaker = "unk"
+original = "その様子を見て、トワもなんだか嬉しくなって微笑む。"
+translation = "그 모습을 보고, 토와도 왠지 기뻐져서 미소 짓는다."
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「ふふっ。先生としても、クリスマスパーティーの件をきっかけに、前よりちょっと親しくなれた気がするかな♪」"
+translation = "「후후. 선생님으로서도, 크리스마스 파티 건을 계기로, 전보다 조금 더 친해진 느낌이 들까나♪」"
+
+[[dialogue]]
+speaker = "unk"
+original = "トワは新星寮のクリスマスパーティーを手伝った一件以来、マハムートのことを『マムちゃん』と愛称で呼ぶようになっていた。"
+translation = "토와는 신성 기숙사의 크리스마스 파티를 도왔던 일 이후로, 마하무트를 『마무짱』이라는 애칭으로 부르게 되었다."
+
+[[dialogue]]
+speaker_original = "セシア"
+speaker_translation = "세시아"
+original = "「じ～っ……」"
+translation = "「빤히……」"
+
+[[dialogue]]
+speaker_original = "セシア"
+speaker_translation = "세시아"
+original = "「先生は……うん♪\u3000プラス１ポイントね！」"
+translation = "「선생님은…… 응♪ 플러스 1포인트네!」"
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「え？」"
+translation = "「에?」"
+
+[[dialogue]]
+speaker_original = "セシア"
+speaker_translation = "세시아"
+original = "「トワ先生、最近少しずつ『ママ<ruby>力<rt>りょく</rt></ruby>』が増しているように感じるわ♪」"
+translation = "「토와 선생님, 요즘 조금씩 『엄마력』이 늘어나고 있는 것처럼 느껴져♪」"
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「ま、ママ！？\u3000わたしが……？」"
+translation = "「엄, 엄마!? 내가……?」"
+
+[[dialogue]]
+speaker_original = "セシア"
+speaker_translation = "세시아"
+original = "「ええ。おそらく、会長と恋人としてお付き合いしている影響ね」"
+translation = "「네. 아마도, 회장과 연인으로서 사귀고 있는 영향이겠지♪」"
+
+[[dialogue]]
+speaker_original = "セシア"
+speaker_translation = "세시아"
+original = "「将来、結婚して子供を作ることを意識し始めたことで、少しずつママへと成長し始めているのだと思うわ♪」"
+translation = "「장래에, 결혼해서 아이를 낳는 것을 의식하기 시작하면서, 조금씩 엄마로 성장하기 시작하고 있다고 생각해♪」"
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「こ、子供ぉ～！？」"
+translation = "「아, 아이라니~!?」"
+
+[[dialogue]]
+speaker_original = "セシア"
+speaker_translation = "세시아"
+original = "「ええ。お付き合いしているのだから、当然、そういうことも考えているのでしょう？」"
+translation = "「네. 사귀고 있으니, 당연히 그런 것도 생각하고 있겠죠?」"
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「か、会長くんと、結婚……！\u3000それに子供……<emoji=heart04>」"
+translation = "「회, 회장 군과, 결혼……! 게다가 아이……<emoji=heart04>」"
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「はわ、はわわわ……<emoji=heart04>」"
+translation = "「하와, 하와와와……<emoji=heart04>」"
+
+[[dialogue]]
+speaker_original = "マハムート"
+speaker_translation = "마하무트"
+original = "「セシア、その辺りにしておきなさい」"
+translation = "「세시아, 그쯤 해두렴」"
+
+[[dialogue]]
+speaker = "unk"
+original = "マハムートがセシアの頭に、ぽんと手を置いて制止する。"
+translation = "마하무트가 세시아의 머리에, 툭 손을 얹어 제지한다."
+
+[[dialogue]]
+speaker_original = "セシア"
+speaker_translation = "세시아"
+original = "「え？\u3000わたくし、何か変なことを言ったかしら……？」"
+translation = "「에? 제가 무슨 이상한 말이라도 했나요……?」"
+
+[[dialogue]]
+speaker_original = "マハムート"
+speaker_translation = "마하무트"
+original = "「先生にも、立場とか色々あるのよ」"
+translation = "「선생님에게도, 입장이라든가 여러 가지가 있어」"
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「はうぅ……<emoji=heart04>\u3000もちろん、会長くんとの将来を、そこまで考えてないわけじゃないけどぉ～……<emoji=heart04>」"
+translation = "「하우우……<emoji=heart04> 물론, 회장 군과의 미래를, 거기까지 생각 안 해본 건 아니지만~……<emoji=heart04>」"
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「今は生徒でもあるし……そういうのは卒業してから……<emoji=heart04>」"
+translation = "「지금은 학생이기도 하고…… 그런 건 졸업하고 나서……<emoji=heart04>」"
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「い、いや、でもその前に……会長くんがどう思ってるのかも、ちゃんと聞かないと……<emoji=heart04>」"
+translation = "「아, 아니, 하지만 그전에…… 회장 군이 어떻게 생각하는지도, 제대로 들어봐야……<emoji=heart04>」"
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「え……えへへへぇ～……<emoji=heart04>」"
+translation = "「에…… 에헤헤헤……<emoji=heart04>」"
+
+[[dialogue]]
+speaker_original = "セシア"
+speaker_translation = "세시아"
+original = "「でも、トワ先生、将来ママになる気はしっかりあるみたいよ？」"
+translation = "「하지만, 토와 선생님, 장래에 엄마가 될 마음은 확실히 있는 것 같아♪」"
+
+[[dialogue]]
+speaker_original = "マハムート"
+speaker_translation = "마하무트"
+original = "「……思ったより、そうみたいね」"
+translation = "「……생각보다, 그런 것 같네」"
+
+[[dialogue]]
+speaker = "unk"
+original = "後日の昼休み。"
+translation = "며칠 뒤의 점심시간."
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「あっ、会長くん！\u3000こっちこっち～♪」"
+translation = "「앗, 회장 군! 여기야 여기~♪」"
+
+[[dialogue]]
+speaker_original = "マハムート"
+speaker_translation = "마하무트"
+original = "「悪いけど、お邪魔してるわよ、会長」"
+translation = "「미안하지만, 같이 좀 신세를 지겠어, 회장」"
+
+[[dialogue]]
+speaker = "unk"
+original = "お２人で一緒に昼食をしてたんですね"
+translation = "두 분이서 함께 점심을 드시고 계셨군요"
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「うん、そうなんだ～♪」"
+translation = "「응, 맞아~♪」"
+
+[[dialogue]]
+speaker_original = "マハムート"
+speaker_translation = "마하무트"
+original = "「先生が快く誘って下さってね」"
+translation = "「선생님이 흔쾌히 초대해 주셔서 말이지」"
+
+[[dialogue]]
+speaker_original = "マハムート"
+speaker_translation = "마하무트"
+original = "「……そうだわ。ちょうど会長に、言っておきたいことがあったの」"
+translation = "「……맞다. 마침 회장에게, 해두고 싶은 말이 있었어」"
+
+[[dialogue]]
+speaker = "unk"
+original = "なんだろうと俺が首を傾げていると、マムは少し真剣な表情で俺に告げる。"
+translation = "무엇일까 하고 내가 고개를 갸우뚱하자, 마무는 조금 진지한 표정으로 나에게 고한다."
+
+[[dialogue]]
+speaker_original = "マハムート"
+speaker_translation = "마하무트"
+original = "「トワ先生は、尊敬できる女性よ。だから会長――」"
+translation = "「토와 선생님은, 존경할 만한 여성이야. 그러니까 회장――」"
+
+[[dialogue]]
+speaker_original = "マハムート"
+speaker_translation = "마하무트"
+original = "「先生を将来、しっかりと支えられるような男になれるよう、自分を磨きなさい。いいわね？」"
+translation = "「선생님을 장래에, 확실히 받쳐줄 수 있는 남자가 될 수 있도록, 스스로를 가다듬으렴. 알겠지?」"
+
+[[dialogue]]
+speaker = "unk"
+original = "い、イエス・マム"
+translation = "예, 예스 마무"
+
+[[dialogue]]
+speaker = "unk"
+original = "よくわからないが、俺はとりあえずその言葉を頭の中に入れながら、こくこくと頷く。"
+translation = "잘은 모르겠지만, 나는 일단 그 말을 머릿속에 담아두며, 끄덕끄덕 고개를 끄덕인다."
+
+[[dialogue]]
+speaker_original = "マハムート"
+speaker_translation = "마하무트"
+original = "「先生も、困ったことがあれば、年齢や立場なんて気になさらず、私に相談しに来て下さい」"
+translation = "「선생님도, 곤란한 일이 있으면, 나이나 입장 같은 건 신경 쓰지 마시고, 저에게 상담하러 오세요」"
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「え？\u3000あっ、はい！\u3000イエス・マム……！」"
+translation = "「에? 아, 네! 예스 마무……!」"
+
+[[dialogue]]
+speaker_original = "マハムート"
+speaker_translation = "마하무트"
+original = "「ふふっ。私は生徒なんですから、先生はそんなに畏まらなくても大丈夫ですよ」"
+translation = "「후후. 저는 학생이니까, 선생님은 그렇게 황송해하지 않으셔도 괜찮아요」"
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「あっ……なんか、マムちゃんがカッコいいな～って思っちゃって、つい……♪」"
+translation = "「앗…… 왠지, 마무짱이 멋지다~고 생각해서, 그만……♪」"
+
+[[dialogue]]
+speaker = "unk"
+original = "むむっ……！\u3000俺も負けませんから！"
+translation = "으윽……! 저도 지지 않을 거니까요!"
+
+[[dialogue]]
+speaker_original = "マハムート"
+speaker_translation = "마하무트"
+original = "「って、何を張り合おうとしてるのよ……」"
+translation = "「아니, 뭘 겨루려고 하는 거야……」"
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「も、もしかして会長くん……」"
+translation = "「혹, 혹시 회장 군……」"
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「先生がマムちゃんと仲良くしてるから、焼き餅を焼いてくれてるの？」"
+translation = "「선생님이 마무짱이랑 친하게 지내니까, 질투해 주는 거야?」"
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「え、えへへ……<emoji=heart04>\u3000だとしたら、それはちょっと嬉しいかもぉ～……<emoji=heart04>」"
+translation = "「에, 에헤헤……<emoji=heart04> 그렇다면, 그건 조금 기쁠지도~……<emoji=heart04>」"
+
+[[dialogue]]
+speaker_original = "マハムート"
+speaker_translation = "마하무트"
+original = "「……だそうよ。よかったわね、会長」"
+translation = "「……라는데. 잘됐네, 회장」"
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「そ、その……先生は、会長くんのこともちゃんとカッコいいと思ってるから、大丈夫だよ？」"
+translation = "「그, 저기…… 선생님은, 회장 군도 충분히 멋지다고 생각하니까, 괜찮아?」"
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「えへへへ……<emoji=heart04>」"
+translation = "「에헤헤헤……<emoji=heart04>」"
+
+[[dialogue]]
+speaker = "unk"
+original = "照れながらそう言うトワちゃん先生に、俺もなんだか少し照れてしまう。"
+translation = "부끄러워하며 그렇게 말하는 토와짱 선생님에게, 나도 왠지 조금 쑥스러워지고 만다."
+
+[[dialogue]]
+speaker = "unk"
+original = "そんな俺たちの様子を見て、マムはやれやれといったように小さく笑うのだった。"
+translation = "그런 우리들의 모습을 보고, 마무는 어쩔 수 없다는 듯이 살짝 미소 짓는 것이었다."
+

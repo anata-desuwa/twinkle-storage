@@ -1,0 +1,389 @@
+[[dialogue]]
+speaker = "unk"
+original = "クリスマスパーティーを終えた後日。"
+translation = "크리스마스 파티를 마친 며칠 뒤."
+
+[[dialogue]]
+speaker = "unk"
+original = "メイプルはマハムートと、クリスマスフォームの戦闘訓練を行っていた。"
+translation = "메이플은 마하무트와, 크리스마스 폼의 전투 훈련을 실시하고 있었다."
+
+[[dialogue]]
+speaker_original = "メイプル"
+speaker_translation = "메이플"
+original = "「マム、訓練を見て頂いてありがとうございます！」"
+translation = "「맘, 훈련을 봐 주셔서 감사합니다!」"
+
+[[dialogue]]
+speaker_original = "マハムート"
+speaker_translation = "마하무트"
+original = "「先輩の星騎士として、後輩を指導するのは当然のことよ。クリスマスパーティーも手伝ってもらったしね」"
+translation = "「선배 성기사로서, 후배를 지도하는 것은 당연한 일이야. 크리스마스 파티도 도와주었고 말이지」"
+
+[[dialogue]]
+speaker_original = "マハムート"
+speaker_translation = "마하무트"
+original = "「それに――」"
+translation = "「거기에――」"
+
+[[dialogue]]
+speaker_original = "マハムート"
+speaker_translation = "마하무트"
+original = "「メイプル、あなたは新星寮の寮生ではないけれど……今回のことで、私たちの間にも多少なりとも『繋がり』ができたわ」"
+translation = "「메이플, 당신은 신성료의 기숙사생은 아니지만…… 이번 일로, 우리들 사이에도 다소나마 『연결』이 생겼어」"
+
+[[dialogue]]
+speaker_original = "マハムート"
+speaker_translation = "마하무트"
+original = "「だから、これからも何かあれば、畏怖をもって来なさい。先輩として、相談くらいなら乗ってあげるわ」"
+translation = "「그러니까, 앞으로도 무슨 일이 있으면, 외포를 가지고 오렴. 선배로서, 상담 정도라면 응해 줄 테니까」"
+
+[[dialogue]]
+speaker_original = "メイプル"
+speaker_translation = "메이플"
+original = "「それって……」"
+translation = "「그건……」"
+
+[[dialogue]]
+speaker_original = "メイプル"
+speaker_translation = "메이플"
+original = "「つまりは、マムとの間に『絆』ができたってことですよね？\u3000にへへ♪」"
+translation = "「요컨대, 맘과의 사이에 『인연』이 생겼다는 뜻이죠? 니헤헤♪」"
+
+[[dialogue]]
+speaker_original = "マハムート"
+speaker_translation = "마하무트"
+original = "「……やれやれ。今回、クリスマスパーティーの準備を進める最中に思っていたけれど……」"
+translation = "「……이런이런. 이번에, 크리스마스 파티 준비를 진행하는 도중에 생각했지만……」"
+
+[[dialogue]]
+speaker_original = "マハムート"
+speaker_translation = "마하무트"
+original = "「あなた、私のことをあまり『畏怖』していないようね？」"
+translation = "「당신, 나를 그다지 『외포』하지 않는 것 같네?」"
+
+[[dialogue]]
+speaker_original = "メイプル"
+speaker_translation = "메이플"
+original = "「え？\u3000いやいや、尊敬してますよ！」"
+translation = "「네? 아니아니, 존경하고 있어요!」"
+
+[[dialogue]]
+speaker_original = "メイプル"
+speaker_translation = "메이플"
+original = "「だけど……マムって、すごく優しいじゃないですか！\u3000<ruby>煌嶺<rt>こうれい</rt></ruby>とかと比べたら、全然怖くはないですよ！」"
+translation = "「하지만…… 맘은, 엄청 상절하잖아요! <ruby>코우레이<rt>코레이</rt></ruby> 같은 애들과 비교하면, 전혀 무섭지 않아요!」"
+
+[[dialogue]]
+speaker_original = "メイプル"
+speaker_translation = "메이플"
+original = "「あっ、別に舐めてるとかじゃなくて、褒めてますからね！」"
+translation = "「앗, 딱히 얕보는 게 아니라, 칭찬하는 거니까요!」"
+
+[[dialogue]]
+speaker_original = "マハムート"
+speaker_translation = "마하무트"
+original = "「全く……竜相手に何を言っているんだか。……まあ、いいわ」"
+translation = "「참 나…… 용을 상대로 무슨 말을 하고 있는 건지. ……뭐, 좋아」"
+
+[[dialogue]]
+speaker_original = "マハムート"
+speaker_translation = "마하무트"
+original = "「なら――あの女帝様の前でも堂々と立てるように、鍛えてあげるわ」"
+translation = "「그렇다면――그 여제님 앞에서도 당당히 설 수 있도록, 단련해 주겠어」"
+
+[[dialogue]]
+speaker_original = "マハムート"
+speaker_translation = "마하무트"
+original = "「あなたは本気で『魔王』を目指して、人間界に来たのでしょう？」"
+translation = "「당신은 진심으로 『마왕』을 목표로, 인간계에 온 것이잖아?」"
+
+[[dialogue]]
+speaker_original = "メイプル"
+speaker_translation = "메이플"
+original = "「……！」"
+translation = "「……!」"
+
+[[dialogue]]
+speaker_original = "メイプル"
+speaker_translation = "메이플"
+original = "「イエス・マム！\u3000よろしくお願いします！」"
+translation = "「예스·맘! 잘 부탁드립니다!」"
+
+[[dialogue]]
+speaker_original = "マハムート"
+speaker_translation = "마하무트"
+original = "「いい返事ね。さあ、続けるわよ」"
+translation = "「좋은 대답이야. 자, 계속하겠어」"
+
+[[dialogue]]
+speaker = "unk"
+original = "また別の日。"
+translation = "또 다른 날."
+
+[[dialogue]]
+speaker = "unk"
+original = "マハムートは、トワ先生を訪ねていた。"
+translation = "마하무트는, 토와 선생님을 찾아가 있었다."
+
+[[dialogue]]
+speaker_original = "マハムート"
+speaker_translation = "마하무트"
+original = "「先生、先日はクリスマスパーティーをお手伝い頂き、ありがとうございました」"
+translation = "「선생님, 얼마 전에는 크리스마스 파티를 도와주셔서, 감사했습니다」"
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「こちらこそ、先生もおかげでクリスマスフォームの力を起動することができたし、楽しかったよ♪」"
+translation = "「나야말로, 선생님도 덕분에 크리스마스 폼의 힘을 기동할 수 있었고, 즐거웠어♪」"
+
+[[dialogue]]
+speaker_original = "マハムート"
+speaker_translation = "마하무트"
+original = "「それと……」"
+translation = "「그리고……」"
+
+[[dialogue]]
+speaker_original = "マハムート"
+speaker_translation = "마하무트"
+original = "「先日、相談に乗って頂いたことも、感謝しています」"
+translation = "「얼마 전, 상담에 응해 주신 것도, 감사하고 있습니다」"
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「先生として、マハムートちゃんの役に立てたなら、わたしも嬉しいよ」"
+translation = "「선생님으로서, 마하무트짱에게 도움이 되었다면, 나도 기뻐」"
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「これからも、何かあれば遠慮せずに言ってね」"
+translation = "「앞으로도, 무슨 일이 있으면 거리낌 없이 말하렴」"
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「先生も、もっと頼ってもらえるように、大人として頑張るから♪」"
+translation = "「선생님도, 좀 더 의지받을 수 있도록, 어른으로서 노력할 테니까♪」"
+
+[[dialogue]]
+speaker_original = "マハムート"
+speaker_translation = "마하무트"
+original = "「はい。それで先生……」"
+translation = "「네. 그래서 선생님……」"
+
+[[dialogue]]
+speaker_original = "マハムート"
+speaker_translation = "마하무트"
+original = "「よろしければ――また少し、ご相談してもよろしいでしょうか？」"
+translation = "「괜찮으시다면――다시 조금, 상담드려도 괜찮을까요?」"
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「！\u3000うん、もちろん♪\u3000どんな相談かな？」"
+translation = "「! 응, 물론이지♪ 어떤 상담일까?」"
+
+[[dialogue]]
+speaker_original = "マハムート"
+speaker_translation = "마하무트"
+original = "「実は、私――」"
+translation = "「실은, 저――」"
+
+[[dialogue]]
+speaker_original = "マハムート"
+speaker_translation = "마하무트"
+original = "「将来、魔界の地元に星術使いの教育機関を作りたいと考えているんです」"
+translation = "「장래에, 마계의 고향에 성술사의 교육 기관을 만들고 싶다고 생각하고 있어요」"
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「魔界に……！？」"
+translation = "「마계에……!?」"
+
+[[dialogue]]
+speaker_original = "マハムート"
+speaker_translation = "마하무트"
+original = "「はい。これまでは、１人で考えていたんですが……」"
+translation = "「네. 지금까지는, 혼자서 생각하고 있었습니다만……」"
+
+[[dialogue]]
+speaker_original = "マハムート"
+speaker_translation = "마하무트"
+original = "「ちゃんと言葉にして、人に相談することも必要なのだと……今回のことで学びました」"
+translation = "「제대로 말로 표현해서, 사람에게 상담하는 것도 필요하다는 것을…… 이번 일로 배웠습니다」"
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「……そっか！\u3000だったら、先生にできることがあれば協力するよ♪」"
+translation = "「……그렇구나! 그렇다면, 선생님이 할 수 있는 일이 있다면 협력할게♪」"
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「マハムートちゃんが教育の道を目指すの、先生、すごくいいと思う♪」"
+translation = "「마하무트짱이 교육의 길을 목표로 하는 거, 선생님, 아주 좋다고 생각해♪」"
+
+[[dialogue]]
+speaker_original = "マハムート"
+speaker_translation = "마하무트"
+original = "「ありがとうございます」"
+translation = "「감사합니다」"
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「あっ……そうだ！」"
+translation = "「앗…… 맞다!」"
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「マハムートちゃん、その代わりと言ってはなんだけど……」"
+translation = "「마하무트짱, 그 대신이라고 하긴 뭐하지만……」"
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「今ちょうど２人きりだし、先生のワガママ、聞いてもらってもいいかな？」"
+translation = "「지금 마침 둘뿐이고, 선생님의 떼쓰기, 들어주어도 괜찮을까?」"
+
+[[dialogue]]
+speaker_original = "マハムート"
+speaker_translation = "마하무트"
+original = "「？\u3000はい、なんでしょう……？」"
+translation = "「? 네, 무엇인가요……?」"
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「マハムートちゃんは３年生だし、寮長っていう立場もあるし、それに親元も離れてるでしょ？」"
+translation = "「마하무트짱은 3학년이고, 기숙사장이라는 입장도 있고, 거기에 부모님과도 떨어져 있잖아?」"
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「それで、誰かに褒めてもらえる機会って、あんまりないんじゃないかなって」"
+translation = "「그래서, 누군가에게 칭찬받을 수 있는 기회가, 그다지 없지 않을까 해서」"
+
+[[dialogue]]
+speaker_original = "マハムート"
+speaker_translation = "마하무트"
+original = "「え？\u3000ええ……まあ、そうですね」"
+translation = "「네? 에에…… 뭐, 그렇네요」"
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「だから――ちょっと失礼するね♪」"
+translation = "「그러니까――잠깐 실례할게♪」"
+
+[[dialogue]]
+speaker = "unk"
+original = "そう言うとトワ先生は、マハムートの頭に、そっと手を置く。"
+translation = "그렇게 말하자 토와 선생님은, 마하무트의 머리에, 슬그머니 손을 올린다."
+
+[[dialogue]]
+speaker_original = "マハムート"
+speaker_translation = "마하무트"
+original = "「！？\u3000せ、先生……！？」"
+translation = "「!? 선, 선생님……!?」"
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「マハムートちゃん――」"
+translation = "「마하무트짱――」"
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「新星寮のクリスマスパーティー、よく頑張りました♪\u3000よしよし♪」"
+translation = "「신성료의 크리스마스 파티, 수고 많았어요♪ 쓰담쓰담♪」"
+
+[[dialogue]]
+speaker_original = "マハムート"
+speaker_translation = "마하무트"
+original = "「……！」"
+translation = "「……!」"
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「ごめんね。マハムートちゃんが言う『畏怖』っていうのは、足りてないかもしれないけど……」"
+translation = "「미안해. 마하무트짱이 말하는 『외포』라는 건, 부족할지 모르지만……」"
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「先生、ちゃんと褒めてあげたかったんだ」"
+translation = "「선생님, 제대로 칭찬해 주고 싶었어」"
+
+[[dialogue]]
+speaker_original = "マハムート"
+speaker_translation = "마하무트"
+original = "「いえ……その……」"
+translation = "「아니요…… 그……」"
+
+[[dialogue]]
+speaker_original = "マハムート"
+speaker_translation = "마하무트"
+original = "「ありがとう、ございます……」"
+translation = "「감사, 합니다……」"
+
+[[dialogue]]
+speaker = "unk"
+original = "マハムートは顔を赤くして、俯く。"
+translation = "마하무트는 얼굴을 붉히며, 고개를 숙인다."
+
+[[dialogue]]
+speaker = "unk"
+original = "そうして、そのまましばらくの間、大人しく撫でられているのだった。"
+translation = "그렇게, 그대로 한동안, 얌전히 쓰다듬어지고 있는 것이었다."
+
+[[dialogue]]
+speaker = "unk"
+original = "後日。"
+translation = "며칠 뒤."
+
+[[dialogue]]
+speaker = "unk"
+original = "新星寮のロビーの壁に、マハムートが１枚の写真を額縁に入れて飾っていた。"
+translation = "신성료의 로비 벽에, 마하무트가 한 장의 사진을 액자에 넣어 장식하고 있었다."
+
+[[dialogue]]
+speaker_original = "マハムート"
+speaker_translation = "마하무트"
+original = "「――こんなところかしら？」"
+translation = "「――이쯤일까?」"
+
+[[dialogue]]
+speaker = "unk"
+original = "それは、クリスマスパーティーの際に撮った集合写真。"
+translation = "그것은, 크리스마스 파티 때 찍은 단체 사진."
+
+[[dialogue]]
+speaker = "unk"
+original = "そこには、寮生たちも、パーティーを訪れてくれた生徒たちも、みんな楽しそうな笑顔で写っていた。"
+translation = "거기에는, 기숙사생들도, 파티를 찾아와 준 학생들도, 모두 즐거운 듯한 미소로 찍혀 있었다."
+
+[[dialogue]]
+speaker = "unk"
+original = "そして、みんなに囲まれながら中心に写っているのは――"
+translation = "그리고, 모두에게 둘러싸인 채 중심으로 찍혀 있는 것은――"
+
+[[dialogue]]
+speaker_original = "マハムート"
+speaker_translation = "마하무트"
+original = "「……悪くないわね」"
+translation = "「……나쁘지 않네」"
+
+[[dialogue]]
+speaker = "unk"
+original = "マハムートは写真に写った自身と同じように、ふっと小さく微笑むのだった。"
+translation = "마하무트는 사진에 찍힌 자신과 마찬가지로, 풋하고 작게 미소 짓는 것이었다."
+

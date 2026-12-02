@@ -30,7 +30,7 @@ translation = "「네. 예약 추첨은 10배 이상의 배율이었다고 해�
 speaker_original = "シュティレ"
 speaker_translation = "슈틸레"
 original = "「ですが最新型ギガンドムを入手できたのは、会長がアルバイトを紹介してくれたおかげでもあります」"
-translation = ""
+translation = "「하지만 최신형 기간돔을 입수할 수 있었던 것은, 회장이 알바를 소개해 준 덕분이기도 합니다」"
 
 [[dialogue]]
 speaker_original = "シュティレ"
@@ -59,7 +59,7 @@ translation = "「게다가 퍼스트 기간돔 제24화에서도 비슷한 교�
 speaker_original = "シュティレ"
 speaker_translation = "슈틸레"
 original = "「ニッパーやヤスリなど、工具はすべて２人分用意してあります。遠慮はいりませんよ」"
-translation = ""
+translation = "「니퍼나 줄 등, 공구는 전부 2인분 준비해 두었습니다. 사양하실 필요 없습니다」"
 
 [[dialogue]]
 speaker = "unk"
@@ -130,7 +130,7 @@ translation = "「좋아…… 마지막 서브 암, 장착 완료……!」"
 speaker_original = "シュティレ"
 speaker_translation = "슈틸레"
 original = "「完成しました、会長！\u3000ぶいっ」"
-translation = ""
+translation = "「완성했습니다, 회장님! 브이」"
 
 [[dialogue]]
 speaker = "unk"

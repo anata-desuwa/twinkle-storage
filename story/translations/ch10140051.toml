@@ -1,0 +1,375 @@
+[[dialogue]]
+speaker = "unk"
+original = "第１話,トワ先生とクリスマス,P"
+translation = "제1화, 토와 선생님과 크리스마스, P"
+
+[[dialogue]]
+speaker = "unk"
+original = "クリスマスイブの夜に、学園や新星寮でのクリスマスパーティーが終わった後。"
+translation = "크리스마스이브 밤에, 학원과 신성 기숙사에서의 크리스마스 파티가 끝난 후."
+
+[[dialogue]]
+speaker = "unk"
+original = "帰宅する前に、俺はトワちゃん先生と２人きりになれる場所として、リゾート結界のプライベートビーチへとやって来ていた。"
+translation = "귀가하기 전에, 나는 토와짱 선생님과 둘만 있을 수 있는 장소로서, 리조트 결계의 프라이빗 비치로 와 있었다."
+
+[[dialogue]]
+speaker = "unk"
+original = "トワちゃん、お疲れ様"
+translation = "토와짱, 수고했어"
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「会長くんもね♪\u3000星徒会のクリスマスパーティーの方も、成功したみたいでよかった♪」"
+translation = "「회장군도♪ 성도회 크리스마스 파티 쪽도, 성공한 것 같아서 다행이야♪」"
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「わたしも無事にクリスマスフォームを起動することができたし……」"
+translation = "「나도 무사히 크리스마스 폼을 기동할 수 있었고……」"
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「あとは会長くんにプレゼントを渡せれば……今回のクリスマスは花丸かな♪」"
+translation = "「남은 건 회장군에게 선물을 건넬 수 있다면…… 이번 크리스마스는 참 잘했어요 도장이려나♪」"
+
+[[dialogue]]
+speaker = "unk"
+original = "トワちゃんはそう言って、綺麗にラッピングされた箱を俺へと手渡してくれる。"
+translation = "토와짱은 그렇게 말하며, 예쁘게 포장된 상자를 나에게 건네준다."
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「はい、会長くん……これをどうぞ♪」"
+translation = "「자, 회장군…… 이걸 받으렴♪」"
+
+[[dialogue]]
+speaker = "unk"
+original = "これって、『万年筆』……？"
+translation = "이거, 『만년필』……?"
+
+[[dialogue]]
+speaker = "unk"
+original = "許可をもらって包装を開けると、中には高級そうな木箱があった。"
+translation = "허락을 받고 포장을 열자, 안에는 고급스러워 보이는 목제 상자가 있었다."
+
+[[dialogue]]
+speaker = "unk"
+original = "それを更に開けると、高そうな漆仕上げと金装飾が施された『万年筆』が納まっていた。"
+translation = "그것을 더욱 열자, 비싸 보이는 칠기 마감과 금장식이 가미된 『만년필』이 들어있었다."
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「うん。会長くん、以前バイト先で書類仕事してた時に使ったことがあるって、話してくれたことがあったでしょ？」"
+translation = "「응. 회장군, 이전에 알바자리에서 서류 업무 했을 때 써본 적이 있다고, 이야기해 준 적 있었잖아?」"
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「それで、慣れるとすごい使いやすかったって言ってたから……」"
+translation = "「그래서, 익숙해지니까 엄청 쓰기 편했다고 말했었으니까……」"
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「会長くんは今も星徒会で沢山書類仕事をしてるし、日常的に使えるプレゼントとして、どうかな～って……♪」"
+translation = "「회장군은 지금도 성도회에서 서류 일을 많이 하고 있고, 일상적으로 쓸 수 있는 선물로서, 어떨까~ 하고……♪」"
+
+[[dialogue]]
+speaker = "unk"
+original = "でもこれ、すごい高いやつじゃない……？"
+translation = "하지만 이거, 엄청 비싼 물건 아니야……?"
+
+[[dialogue]]
+speaker = "unk"
+original = "以前バイトで使って興味を持った時に、ネットで調べてみたことがあったのだ。"
+translation = "이전에 알바에서 사용해 보고 흥미를 가졌을 때, 인터넷으로 검색해 본 적이 있었다."
+
+[[dialogue]]
+speaker = "unk"
+original = "そして、今回トワちゃんがプレゼントしてくれたものは、有名メーカーの１本１０万テルスくらいする<ruby>実用上位<rt>ハイエンド</rt></ruby>モデルのものだった。"
+translation = "그리고, 이번에 토와짱이 선물해 준 것은, 유명 메이커의 1자루에 10만 테르스 정도 하는 <ruby>실용 상위<rt>하이에어드</rt></ruby> 모델의 것이었다."
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「その……日常的に使うものだし、それならなるべくいいものを選んで、喜んで貰えたらな～って思って……♪」"
+translation = "「그…… 일상적으로 쓰는 물건이고, 그렇다면 가급적 좋은 걸 골라서, 기뻐해 준다면 좋겠네~ 싶어서……♪」"
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「それにほら、先生、大人だし！\u3000こういう時こそ奮発しちゃおっかな～って！」"
+translation = "「게다가 봐봐, 선생님, 어른이고! 이럴 때야말로 한턱내볼까나~ 하고!」"
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「ま、まぁ……１番は、先生が会長くんに喜んでもらいたかったというか……」"
+translation = "「뭐, 뭐어…… 1순위는, 선생님이 회장군을 기쁘게 해주고 싶었다고나 할까……」"
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「会長くんは先生にとって、初めての彼氏だし……」"
+translation = "「회장군은 선생님에게 있어서, 첫 남자친구고……」"
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「初めて一緒に過ごすクリスマスだから、ちょっとくらい張り切ってもいいかな～って<emoji=heart04>\u3000えへへ……♪」"
+translation = "「처음으로 함께 보내는 크리스마스니까, 조금쯤은 의욕을 내도 괜찮으려나~ 하고<emoji=heart04> 에헤헤……♪」"
+
+[[dialogue]]
+speaker = "unk"
+original = "ありがとう。ずっと大切に使うよ"
+translation = "고마워. 평생 소중히 쓸게"
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「うん、会長くんが普段使いしてくれたら、先生としてはすごく嬉しいな♪」"
+translation = "「응, 회장군이 평소에 잘 써준다면, 선생님으로서는 엄청 기쁠 거야♪」"
+
+[[dialogue]]
+speaker = "unk"
+original = "次は俺の番だ。トワちゃんに、同じくラッピングされたプレゼントを手渡す。"
+translation = "다음은 내 차례다. 토와짱에게, 마찬가지로 포장된 선물을 건넨다."
+
+[[dialogue]]
+speaker = "unk"
+original = "トワちゃんが嬉しそうに包装を開けると――"
+translation = "토와짱이 기쁜 듯이 포장을 열자――"
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「わぁっ♪\u3000可愛い猫のマグカップ……！」"
+translation = "「와아♪ 귀여운 고양이 머그컵……!」"
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「あっ！\u3000もしかして先生が、この間マグカップの取っ手が壊れちゃったって話をしてたから……？」"
+translation = "「앗! 혹시 선생님이, 요전에 머그컵 손잡이가 부러졌다고 이야기했던 것 때문에……?」"
+
+[[dialogue]]
+speaker = "unk"
+original = "俺は頷く。"
+translation = "나는 끄덕인다."
+
+[[dialogue]]
+speaker = "unk"
+original = "トワちゃんが普段使いしていたマグカップの取っ手は、綺麗に根元から欠けており、クリスマスパーティーが終わるまでの期間は、そのまま使うつもりだと聞いていた。"
+translation = "토와짱이 평소에 쓰던 머그컵 손잡이는, 깔끔하게 뿌리부터 깨져 있었고, 크리스마스 파티가 끝날 때까지의 기간은, 그대로 쓸 작정이라고 들었었다."
+
+[[dialogue]]
+speaker = "unk"
+original = "だから、新しい物をプレゼントしたいと思ったのだ。"
+translation = "그래서, 새로운 물건을 선물하고 싶다고 생각했던 것이다."
+
+[[dialogue]]
+speaker = "unk"
+original = "申し訳ないんだけど……"
+translation = "미안하지만……"
+
+[[dialogue]]
+speaker = "unk"
+original = "俺のは高いものじゃないから"
+translation = "내 건 비싼 게 아니라서"
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「いやいや、そんなこと気にしなくていいよ！」"
+translation = "「아냐 아냐, 그런 거 신경 쓰지 않아도 돼!」"
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「だって先生、今すっごく嬉しいもん！」"
+translation = "「그야 선생님, 지금 엄청 기쁜걸!」"
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「会長くんがわたしのことを考えて選んでくれたもので、先生にとっては唯一無二のプレゼントなんだから♪」"
+translation = "「회장군이 나를 생각해서 골라준 거라서, 선생님에게는 유일무이한 선물인 걸♪」"
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「わたし、絶対に毎日使うし！\u3000というか、これは壊れても金継ぎとか使って修理するから！」"
+translation = "「나, 절대로 매일 쓸 거고! 그보다, 이건 부러져도 킨츠기 같은 걸 써서 수리할 거니까!」"
+
+[[dialogue]]
+speaker = "unk"
+original = "じゃあお互い、大切に、だね"
+translation = "그럼 서로, 소중하게, 네"
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「うんっ♪\u3000素敵なプレゼントをありがとう、会長くん♪」"
+translation = "「응♪ 멋진 선물을 고마워, 회장군♪」"
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「これから２人で、大切に使っていこうね♪」"
+translation = "「앞으로 둘이서, 소중하게 써 나가자♪」"
+
+[[dialogue]]
+speaker = "unk"
+original = "嬉しそうにプレゼントを抱き締めながら笑うトワちゃんを見て、俺も自然と笑みを浮かべていた。"
+translation = "기쁜 듯이 선물을 껴안으며 웃는 토와짱을 보며, 나도 자연스럽게 미소를 띠고 있었다."
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「……そ、それで」"
+translation = "「……그, 그래서」"
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「約束してたプレゼント交換は、これでできたわけだけど……この後はもう、家に帰る？」"
+translation = "「약속했던 선물 교환은, 이걸로 된 셈인데…… 이 후에는 이제, 집에 돌아가?」"
+
+[[dialogue]]
+speaker = "unk"
+original = "クリスマスパーティーを終えて、既に夜もだいぶ遅い時間だ。"
+translation = "크리스마스 파티를 마치고, 이미 밤도 제법 늦은 시간이다."
+
+[[dialogue]]
+speaker = "unk"
+original = "トワちゃんと２人の時間をゆっくり過ごすのは、明日のクリスマス当日にしようと決めていた。けれど――"
+translation = "토와짱과 둘만의 시간을 느긋하게 보내는 것은, 내일 크리스마스 당일에 하자고 결정했었다. 하지만――"
+
+[[dialogue]]
+speaker = "unk"
+original = "もう少しだけ、一緒に居たいな"
+translation = "조금만 더, 함께 있고 싶은데"
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「……！\u3000うん……<emoji=heart04>」"
+translation = "「……! 응……<emoji=heart04>」"
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「先生もまだちょっとだけ、一緒にいたいな……<emoji=heart04>」"
+translation = "「선생님도 아직 조금만 더, 함께 있고 싶은걸……<emoji=heart04>」"
+
+[[dialogue]]
+speaker = "unk"
+original = "せっかくのクリスマスイブ。"
+translation = "모처럼의 크리스마스이브."
+
+[[dialogue]]
+speaker = "unk"
+original = "好きな相手を目の前にしていると、やはり触れ合わずに離れてしまうのは、少し寂しく感じてしまうわけで。"
+translation = "좋아하는 상대를 눈앞에 두고 있으면, 역시 서로 떨어져 헤어지는 것은, 조금 쓸쓸하게 느껴져 버리는 법이라."
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「あ……<emoji=heart04>\u3000会長くん……<emoji=heart04>」"
+translation = "「아……<emoji=heart04> 회장군……<emoji=heart04>」"
+
+[[dialogue]]
+speaker = "unk"
+original = "俺はトワちゃんにゆっくり近づくと、その頬を優しく撫でながら、顔を寄せる。"
+translation = "나는 토와짱에게 천천히 다가가, 그 뺨을 다정하게 쓰다듬으며, 얼굴을 가져다 댄다."
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「んっ……<emoji=heart04>\u3000ちゅっ……<emoji=heart04>」"
+translation = "「응읏……<emoji=heart04> 쪽……<emoji=heart04>」"
+
+[[dialogue]]
+speaker = "unk"
+original = "そっと唇を重ねて、キスをする。"
+translation = "살포시 입술을 겹치고, 키스를 한다."
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「はあぁ……<emoji=heart04>\u3000んふぅ……<emoji=heart04>」"
+translation = "「하아아……<emoji=heart04> 응후……<emoji=heart04>」"
+
+[[dialogue]]
+speaker = "unk"
+original = "唇を離すと、トワちゃんは少しだけ潤んだ瞳で俺を見つめていた。"
+translation = "입술을 떼자, 토와짱은 조금 촉촉해진 눈동자로 나를 바라보고 있었다."
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「えへへ……<emoji=heart04>\u3000クリスマスに、好きな人と一緒にいられて……」"
+translation = "「에헤헤……<emoji=heart04> 크리스마스에, 좋아하는 사람과 함께 있을 수 있어서……」"
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「先生、今すっごく幸せな気分……<emoji=heart04>」"
+translation = "「선생님, 지금 엄청 행복한 기분……<emoji=heart04>」"
+
+[[dialogue]]
+speaker = "unk"
+original = "俺もだよ"
+translation = "나도 그래"
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「うん……♪\u3000先生も恋愛のことは、まだまだ勉強中だから……」"
+translation = "「응……♪ 선생님도 연애에 대한 건, 아직 멀었으니까……」"
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「こうやって、会長くんと一緒に過ごしながら……恋人として、少しずつ勉強していけたらいいなって思うんだ」"
+translation = "「이렇게, 회장군과 함께 보내면서…… 연인으로서, 조금씩 공부해 나갈 수 있다면 좋겠다고 생각해」"
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「だから……来年のクリスマスも、その次のクリスマスも……」"
+translation = "「그러니까…… 내년 크리스마스도, 그다음 크리스마스도……」"
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「また会長くんと一緒に過ごせたら、先生は嬉しいな……<emoji=heart04>」"
+translation = "「또 회장군과 함께 보낼 수 있다면, 선생님은 기쁠 거야……<emoji=heart04>」"
+
+[[dialogue]]
+speaker = "unk"
+original = "そう言って、トワちゃんは照れた笑みを浮かべる。"
+translation = "그렇게 말하며, 토와짱은 수줍은 미소를 띤다."
+
+[[dialogue]]
+speaker = "unk"
+original = "俺はトワちゃんの手を取って、指を絡めるようにしっかりと繋ぎながら、頷き返す。"
+translation = "나는 토와짱의 손을 잡고, 손가락을 얽히게 하듯 단단히 쥐며, 고개를 끄덕여 준다."
+
+[[dialogue]]
+speaker_original = "トワ先生"
+speaker_translation = "토와 선생님"
+original = "「ん……<emoji=heart04>\u3000ちゅっ……<emoji=heart04>\u3000んちゅっ……<emoji=heart04>」"
+translation = "「응……<emoji=heart04> 쪽……<emoji=heart04> 쯥……<emoji=heart04>」"
+
+[[dialogue]]
+speaker = "unk"
+original = "それからまた、俺たちは唇を触れ合わせて、聖夜の甘い時間を過ごすのだった。"
+translation = "그러고 나서 다시, 우리들은 입술을 맞대며, 거룩한 밤의 달콤한 시간을 보내는 것이었다."
+
