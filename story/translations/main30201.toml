@@ -7,18 +7,18 @@ translation = "제1화, 『루비네의 수행 방침』, B"
 speaker_original = "ルヴィネ"
 speaker_translation = "루비네"
 original = "「さて……次に私がすべきことは何かしら」"
-translation = "「자…… 다음에 내가 해야 할 일은 뭘까나」"
+translation = "「자…… 다음에 내가 해야 할 일은 뭘까」"
 
 [[dialogue]]
 speaker = "unk"
 original = "端末でスケジュールを確認しながらルヴィネが呟く。"
-translation = "단말기로 스케줄을 확인하면서 루비네가 중얼거린다."
+translation = "단말기로 스케줄을 확인하며 루비네가 중얼거린다."
 
 [[dialogue]]
 speaker_original = "ルヴィネ"
 speaker_translation = "루비네"
 original = "「女神として十全に役目を果たすため、人間界で学べることは徹底的に学んでおきたいわ」"
-translation = "「여신으로서 만전하게 역할을 다하기 위해, 인간계에서 배울 수 있는 것은 철저하게 배워 두고 싶어」"
+translation = "「여신으로서 제 구실을 다하기 위해, 인간계에서 배울 수 있는 것은 철저히 배워두고 싶어」"
 
 [[dialogue]]
 speaker_original = "マグダレナ"
@@ -29,7 +29,7 @@ translation = "「루비네 님……」"
 [[dialogue]]
 speaker = "unk"
 original = "ルヴィネの言葉にマグダレナがやんわりと声をかける。"
-translation = "루비네의 말에 막달레나가 부드럽게 말을 건넨다."
+translation = "루비네의 말에 막달레나 부드럽게 말을 건네다."
 
 [[dialogue]]
 speaker = "unk"
@@ -50,13 +50,13 @@ translation = "그렇기 때문에 막달레나 등 수호천사가 평행세계
 speaker_original = "マグダレナ"
 speaker_translation = "막달레나"
 original = "「テルル様はルヴィネ様に、ヒトとして過ごす時間を設けました」"
-translation = "「텔루르 님은 루비네 님에게, 인간으로서 지내는 시간을 마련해 주셨습니다」"
+translation = "「텔루르 님은 루비네 님에게, 인간으로서 지낼 시간을 마련해 주셨습니다」"
 
 [[dialogue]]
 speaker_original = "マグダレナ"
 speaker_translation = "막달레나"
 original = "「ですが、その『修行期間』とは言葉通りの意味では無いように思います」"
-translation = "「하지만, 그 『수행 기간』이란 말 그대로의 의미는 아니라고 생각합니다」"
+translation = "「하지만, 그 『수행 기간』이란 말이 뜻하는 바가 문자 그대로의 의미는 아닌 것처럼 생각됩니다」"
 
 [[dialogue]]
 speaker_original = "マグダレナ"
@@ -68,61 +68,61 @@ translation = "「극성학원의 여러분과, 청춘을 구가해 주시는 �
 speaker_original = "ルヴィネ"
 speaker_translation = "루비네"
 original = "「ええ、それは理解しているつもりよ。けれど、何かをしていないと落ち着かない性分なの」"
-translation = "「그래, 그것은 이해하고 있을 작정이야. 하지만, 무언가를 하고 있지 않으면 안절부절못하는 성미거든」"
+translation = "「그래, 그것은 이해하고 있을 작정이야. 하지만, 무언가를 하고 있지 않으면 안절부절못하는 성미라서」"
 
 [[dialogue]]
 speaker_original = "ルヴィネ"
 speaker_translation = "루비네"
 original = "「根を詰めて修行をするつもりはないけれど、つい目標や目的が欲しいと思ってしまうのよ」"
-translation = "「기를 쓰고 수행을 할 생각은 없지만, 그만 목표나 목적이 있었으면 좋겠다고 생각해 버리고 마네」"
+translation = "「목을 매고 수행을 할 생각은 없지만, 나도 모르게 목표나 목적을 원하게 되어버려」"
 
 [[dialogue]]
 speaker_original = "マグダレナ"
 speaker_translation = "막달레나"
 original = "「であれば、『女神としての修行』や『女神としての責務』ではなく──」"
-translation = "「그러시다면, 『여신으로서의 수행』이나 『여신으로서의 책무』가 아니라──」"
+translation = "「그러면, 『여신으로서의 수행』이나 『여신으로서의 책무』가 아니라──」"
 
 [[dialogue]]
 speaker_original = "マグダレナ"
 speaker_translation = "막달레나"
 original = "「『この世界に生きるひとりの天使として、色々なことに主観的に関わる、挑戦する』という方針で行動するのはいかがでしょう？」"
-translation = "「『이 세계에 살아가는 한 명의 천사로서, 여러 가지 일에 주관적으로 관여하고, 도전한다』라는 방침으로 행동하시는 것은 어떠신가요?」"
+translation = "「『이 세상에 사는 한 사람의 천사로서, 여러 가지 일에 주관적으로 관여하고, 도전한다』라는 방침으로 행동하시는 것은 어떨까요?」"
 
 [[dialogue]]
 speaker_original = "マグダレナ"
 speaker_translation = "막달레나"
 original = "「先日のオオヒメと同じことです。実際に生きている人々と交わり、経験を重ねること。その過程で人々から何かを学ぶこと」"
-translation = "「요전날의 오오히메와 같은 일입니다. 실제로 살아가고 있는 사람들과 교류하고, 경험을 쌓는 것. 그 과정에서 사람들에게서 무언가를 배우는 것」"
+translation = "「요전의 오오히메와 같은 일입니다. 실제로 살아가고 있는 사람들과 교류하고, 경험을 쌓는 것. 그 과정에서 사람들로부터 무언가를 배우는 것」"
 
 [[dialogue]]
 speaker_original = "マグダレナ"
 speaker_translation = "막달레나"
 original = "「テルル様がルヴィネ様に望まれた『修行』は、そういった事なのではないかと思うのです」"
-translation = "「텔루르 님이 루비네 님에게 바라신 『수행』은, 그러한 일이 아닐까 생각하는 것입니다」"
+translation = "「텔루르 님이 루비네 님에게 바라셨던 『수행』은, 그런 것이 아닐까 생각합니다」"
 
 [[dialogue]]
 speaker_original = "ルヴィネ"
 speaker_translation = "루비네"
 original = "「……確かに、先日、流星学園の附属校に体験入学してみて、学んだわ」"
-translation = "「……확실히, 요전날, 유성학원의 부속교에 체험 입학해 보고, 배웠어」"
+translation = "「……확실히, 요전에 유성학원의 부속교에 체험 입학해 보고, 배웠어」"
 
 [[dialogue]]
 speaker_original = "ルヴィネ"
 speaker_translation = "루비네"
 original = "「関係の無い、第三者として校内を視察しただけでは、気付けなかっただろうと思うことも多かった」"
-translation = "「관계없는, 제3자로서 교내를 시찰한 것만으로는, 깨닫지 못했을 거라 생각하는 점도 많았지」"
+translation = "「상관없는, 제삼자로서 교내를 시찰했을 뿐이라면, 깨닫지 못했을 거라고 생각되는 것도 많았지」"
 
 [[dialogue]]
 speaker_original = "ルヴィネ"
 speaker_translation = "루비네"
 original = "「突然附属生にされて、小さな同級生がたくさん出来てしまって、どうしようかと思う瞬間もあったけれど……」"
-translation = "「갑자기 부속생이 되어서, 어린 동급생이 잔뜩 생겨 버려, 어쩌면 좋을까 생각한 순간도 있었지만……」"
+translation = "「갑자기 부속생이 되어서, 어린 동급생이 잔뜩 생겨버려서, 어쩌나 싶은 순간도 있었지만……」"
 
 [[dialogue]]
 speaker_original = "ルヴィネ"
 speaker_translation = "루비네"
 original = "「主観的に関わる──その重要性は身に染みて理解したわ」"
-translation = "「주관적으로 관여한다── 그 중요성은 뼈저리게 이해했어」"
+translation = "「주관적으로 관여한다──그 중요성은 뼈저리게 이해했어」"
 
 [[dialogue]]
 speaker_original = "ルヴィネ"
@@ -134,66 +134,66 @@ translation = "「그래, 향후 나의 행동 방침으로는, 그것을 내거
 speaker_original = "マグダレナ"
 speaker_translation = "막달레나"
 original = "「例えば、ですが……今なら丁度ハロウィンが近い時期です。まずはそれを体験してみてはいかがでしょう？」"
-translation = "「예를 들면, 입니다만…… 지금이라면 마침 핼러윈이 가까운 시기입니다. 우선은 그것을 체험해 보시는 것은 어떠신가요?」"
+translation = "「예를 들어, 입니다만…… 지금이라면 마침 핼러윈이 가까운 시기입니다. 우선 그것을 체험해 보시는 것은 어떨까요?」"
 
 [[dialogue]]
 speaker_original = "マグダレナ"
 speaker_translation = "막달레나"
 original = "「アルタイルにはハロウィンに詳しい方々がいます」"
-translation = "「알타이르에는 핼러윈에 해박하신 분들이 계십니다」"
+translation = "「알타이르에는 핼러윈에 상세한 분들이 계십니다」"
 
 [[dialogue]]
 speaker_original = "マグダレナ"
 speaker_translation = "막달레나"
 original = "「彼女たちにハロウィンの盛り上げ方を相談して、デネブのハロウィンもアルタイルに負けないよう盛り上げる、というのも良いかもしれません」"
-translation = "「그녀들에게 핼러윈의 분위기를 돋우는 법을 상담하여, 데네브의 핼러윈도 알타이르에 지지 않도록 분위기를 돋운다, 라는 것도 좋을지도 모릅니다」"
+translation = "「그녀들에게 핼러윈 분위기를 띄우는 방법을 상담해서, 데네브의 핼러윈도 알타이르에 지지 않도록 띄운다, 라는 것도 좋을지 모릅니다」"
 
 [[dialogue]]
 speaker_original = "ルヴィネ"
 speaker_translation = "루비네"
 original = "「ふふ……いいわね、それ」"
-translation = "「후후…… 좋네, 그거」"
+translation = "「후후…… 좋은데, 그거」"
 
 [[dialogue]]
 speaker_original = "ルヴィネ"
 speaker_translation = "루비네"
 original = "「デネブにもハロウィンの習慣はあるけれど、お祭りとして大々的に盛り上げる、といったことは久しく行っていないわ」"
-translation = "「데네브에도 핼러윈 풍습은 있지만, 축제로서 대대적으로 분위기를 돋운다, 같은 일은 오랫동안 하지 않았어」"
+translation = "「데네브에도 핼러윈 습관은 있지만, 축제로서 대대적으로 띄운다, 같은 일은 오랫동안 하지 않았어」"
 
 [[dialogue]]
 speaker_original = "ルヴィネ"
 speaker_translation = "루비네"
 original = "「今年からは極星学園星徒会として、改めてハロウィンが盛り上がるように頑張ってみようかしら」"
-translation = "「올해부터는 극성학원 성도회로서, 새로이 핼러윈이 활기차지도록 힘내 볼까나」"
+translation = "「올해부터는 극성학원 성도회로서, 새로이 핼러윈이 활기차지도록 노력해 볼까」"
 
 [[dialogue]]
 speaker_original = "マグダレナ"
 speaker_translation = "막달레나"
 original = "「きっと皆様も喜ぶでしょう」"
-translation = "「분명 여러분도 기뻐하시겠지요」"
+translation = "「분명 여러분도 기뻐하실 겁니다」"
 
 [[dialogue]]
 speaker_original = "ルヴィネ"
 speaker_translation = "루비네"
 original = "「やりがいがありそうね」"
-translation = "「보람이 있을 것 같네」"
+translation = "「보람이 있겠는걸」"
 
 [[dialogue]]
 speaker_original = "マグダレナ"
 speaker_translation = "막달레나"
 original = "「ではアルタイルの有識者に連絡を取り、ハロウィンの事前調査が行えるようにしておきますね」"
-translation = "「그럼 알타이르의 유식자에게 연락을 취해, 핼러윈의 사전 조사를 할 수 있도록 해 두겠습니다」"
+translation = "「그럼 알타이르의 유식자에게 연락을 취해, 핼러윈 사전 조사를 할 수 있도록 해두겠습니다」"
 
 [[dialogue]]
 speaker_original = "ルヴィネ"
 speaker_translation = "루비네"
 original = "「ええ、手配は任せるわ。よろしく頼むわね」"
-translation = "「그래, 수배는 맡길게. 잘 부탁해」"
+translation = "「그래, 수속은 맡길게. 잘 부탁해」"
 
 [[dialogue]]
 speaker = "unk"
 original = "それから数日後、ルヴィネがアルタイルにやってきた。"
-translation = "그러고 나서 며칠 뒤, 루비네가 알타이르에 찾아왔다."
+translation = "그리고 며칠 후, 루비네가 알타이르에 찾아왔다."
 
 [[dialogue]]
 speaker = "unk"
@@ -210,7 +210,7 @@ translation = "「이쪽에서 잠시 기다려 주세요」"
 speaker_original = "ルヴィネ"
 speaker_translation = "루비네"
 original = "「キャナンシー、と言ったかしら？\u3000マグダレナの言うハロウィンの有識者というのは」"
-translation = "「캐넌시, 라고 했던가? 막달레나가 말하는 핼러윈의 유식자라는 건」"
+translation = "「캐넌시, 라고 했던가? 막달레나가 말한 핼러윈 유식자라는 게」"
 
 [[dialogue]]
 speaker_original = "マグダレナ"
@@ -222,25 +222,25 @@ translation = "「네. 유성학원과 신성학원은 매번, 공동으로 핼�
 speaker_original = "マグダレナ"
 speaker_translation = "막달레나"
 original = "「実行委員長として、そのパーティーを始めとしたハロウィン関連の行事を取り仕切っているのが<ruby>瓜姫<rt>うりひめ</rt></ruby>キャナンシーさまです」"
-translation = "「실행위원장으로서, 그 파티를 비롯한 핼러윈 관련 행사를 총괄하고 계신 분이 우리히메 캐넌시 님이십니다」"
+translation = "「실행위원장으로서, 그 파티를 비롯한 핼러윈 관련 행사를 총괄하고 계신 분이 카난시 님입니다」"
 
 [[dialogue]]
 speaker_original = "マグダレナ"
 speaker_translation = "막달레나"
 original = "「後はジャクリーヌさまからもお話も聞くことが出来るとのことでした」"
-translation = "「그 외에는 자클린 님에게서도 이야기를 들을 수 있다고 하셨습니다」"
+translation = "「그 뒤에는 자클린 님에게서도 이야기를 들을 수 있다고 하셨습니다」"
 
 [[dialogue]]
 speaker_original = "ルヴィネ"
 speaker_translation = "루비네"
 original = "「ジャクリーヌ？\u3000それはどんなヒトなのかしら？」"
-translation = "「자클린? 그건 어떤 사람일까나?」"
+translation = "「자클린? 그건 어떤 사람이니?」"
 
 [[dialogue]]
 speaker_original = "マグダレナ"
 speaker_translation = "막달레나"
 original = "「ハロウィンの化身、ジャック・オー・ランタンさまのご息女です。新星学園の１年に在籍していらっしゃいます」"
-translation = "「핼러윈의 화신, 잭 오 랜턴 님의 따님이십니다. 신성학원 1학년에 재학하고 계십니다」"
+translation = "「핼러윈의 화신, 잭 오 란탄 님의 따님이십니다. 신성학원 1학년에 재학 중이십니다」"
 
 [[dialogue]]
 speaker_original = "ルヴィネ"
@@ -252,13 +252,13 @@ translation = "「그런 사람까지, 이 학원에는 있구나」"
 speaker_original = "ルヴィネ"
 speaker_translation = "루비네"
 original = "「けれど思っていた以上にいろいろ聞くことが出来そうで、楽しみだわ」"
-translation = "「하지만 생각했던 것 이상으로 여러 가지 들을 수 있을 것 같아서, 기대되네」"
+translation = "「하지만 생각했던 것 이상으로 여러 가지를 들을 수 있을 것 같아서, 기대되네」"
 
 [[dialogue]]
 speaker_original = "キャナンシー"
 speaker_translation = "캐넌시"
 original = "「あっらぁ～、光栄だわぁ～♪\u3000ハロウィンにそぉ～んな関心を持っていただけるなんてぇ～♪」"
-translation = "「어라아~, 영광이라우~♪ 핼러윈에 그러~한 관심을 가져 주시다니~♪」"
+translation = "「어라아～, 영광이네요오～♪ 핼러윈에 그으렇게 관심을 가져주시다니이～♪」"
 
 [[dialogue]]
 speaker_original = "ルヴィネ"
@@ -270,13 +270,13 @@ translation = "「……!?」"
 speaker_original = "マグダレナ"
 speaker_translation = "막달레나"
 original = "「ルヴィネ様、こちらがキャナンシーさまです」"
-translation = "「루비네 님, 이쪽이 캐넌시 님이십니다」"
+translation = "「루비네 님, 이쪽이 카난시 님이십니다」"
 
 [[dialogue]]
 speaker_original = "キャナンシー"
 speaker_translation = "캐넌시"
 original = "「お待たせしてしまいましたわぁ～！\u3000私、ハロウィン実行委員会会長のキャナンシーよぉ～、よろしくねぇ～♪」"
-translation = "「기다리게 해 버렸다우~! 나, 핼러윈 실행위원회 회장 캐넌시야~, 잘 부탁해~♪」"
+translation = "「기다리게 해버렸네요오～! 저, 핼러윈 실행위원회 회장인 카난시예요오～, 잘 부탁해에～♪」"
 
 [[dialogue]]
 speaker_original = "ルヴィネ"
@@ -288,51 +288,51 @@ translation = "「극성성도회장 루비네야. 핼러윈의 기초에 대해
 speaker_original = "キャナンシー"
 speaker_translation = "캐넌시"
 original = "「まかせてちょうだぁ～い♪\u3000ハロウィンの素晴らしさについて、たぁ～っぷりお勉強していってもらうわぁ～♪」"
-translation = "「맡겨 두라구~♪ 핼러윈의 훌륭함에 대해, 즈~음뿍 공부하고 가라구~♪」"
+translation = "「맡겨만 주라구우～♪ 핼러윈의 훌륭함에 대해, 가아득 공부하고 가라구우～♪」"
 
 [[dialogue]]
 speaker_original = "ルヴィネ"
 speaker_translation = "루비네"
 original = "「よ、よろしく……」"
-translation = "「잘, 잘 부탁해……」"
+translation = "「자, 잘 부탁해……」"
 
 [[dialogue]]
 speaker_original = "キャナンシー"
 speaker_translation = "캐넌시"
 original = "「ゆ～っくりお話しできるように、スゥイ～トなルームを借り切っているのよぉ～♪」"
-translation = "「천~천히 이야기할 수 있도록, 스위~트한 룸을 빌려 두었다우~♪」"
+translation = "「느읏긋하게 이야기할 수 있도록, 스위이트한 룸을 빌려두었다구우～♪」"
 
 [[dialogue]]
 speaker_original = "キャナンシー"
 speaker_translation = "캐넌시"
 original = "「さぁさぁ行きましょぉ～ん♪\u3000ハロウィンの魅力、たぁ～っぷり教えちゃうんだからぁ～♪」"
-translation = "「자자 가자구~♪ 핼러윈의 매력, 즈~음뿍 가르쳐 줄 테니까~♪」"
+translation = "「자자 가자구우～즌♪ 핼러윈의 매력, 가아득 가르쳐줄 테니까아～♪」"
 
 [[dialogue]]
 speaker_original = "マグダレナ"
 speaker_translation = "막달레나"
 original = "「ではキャナンシーさま。よろしくお願いします」"
-translation = "「그럼 캐넌시 님. 잘 부탁드립니다」"
+translation = "「그럼 카난시 님. 잘 부탁드립니다」"
 
 [[dialogue]]
 speaker_original = "キャナンシー"
 speaker_translation = "캐넌시"
 original = "「まかせてぇ～♪\u3000さ、参りましょ～っ♪」"
-translation = ""
+translation = "「맡겨줘어～♪ 자, 가자구요～앗♪」"
 
 [[dialogue]]
 speaker_original = "ルヴィネ"
 speaker_translation = "루비네"
 original = "「ひゃ、わぁああああーーーっ！！！！」"
-translation = "「히, 와아아아아아ーー앗!!!!」"
+translation = "「햑, 와아아아아아ーーー앗!!!!」"
 
 [[dialogue]]
 speaker = "unk"
 original = "こうしてキャナンシーによってルヴィネはさらわれ──"
-translation = "이렇게 캐넌시에 의해 루비네는 납치되어──"
+translation = "이렇게 해서 카난시에 의해 루비네는 납치되고──"
 
 [[dialogue]]
 speaker = "unk"
 original = "もとい、キャナンシーの用意したスイートルームへ案内され、ハロウィンの何たるかについて教え込まれるのだった。"
-translation = "모토이, 캐넌시가 준비한 스위트룸으로 안내되어, 핼러윈이란 무엇인가에 대해 철저히 교육받는 것이었다."
+translation = "아니지, 카난시가 준비한 스위트룸으로 안내되어, 핼러윈이 무엇인가에 대해 철저히 교육받는 것이었다."
 

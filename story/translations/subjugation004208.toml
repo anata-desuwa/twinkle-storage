@@ -1,0 +1,340 @@
+[[dialogue]]
+speaker_original = "イングリット"
+speaker_translation = "잉그리드"
+original = "「どうした、使いこなしてその程度か？」"
+translation = "「어찌 된 거냐, 익숙해져서 그 정도인가?」"
+
+[[dialogue]]
+speaker_original = "エンジュ"
+speaker_translation = "엔쥬"
+original = "「そういうお前もボロボロになってるだろうが……！\u3000ジュリエッテ、あたしに合わせろっ！」"
+translation = "「그런 너도 너덜너덜해졌잖아……! 줄리에트, 나한테 맞춰!」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「エンジュ様こそ、わたくしに揃えてくださいませっ！」"
+translation = "「엔쥬 님이야말로, 저에게 맞춰 주시옵소서!」"
+
+[[dialogue]]
+speaker_original = "イングリット"
+speaker_translation = "잉그리드"
+original = "「むっ……！？」"
+translation = "「훔……!?」"
+
+[[dialogue]]
+speaker = "unk"
+original = "エンジュとジュリエッテが踏み込み、イングリットの左右から同時に銃口を向ける。"
+translation = "엔쥬와 줄리에트가 파고들어, 잉그리드의 좌우에서 동시에 총구를 겨눈다."
+
+[[dialogue]]
+speaker_original = "エンジュ"
+speaker_translation = "엔쥬"
+original = "「ブラック・タイド・ネメシス！」"
+translation = "「블랙 타이드 네메시스!」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「カスケードカンタービレ！」"
+translation = "「카스케이드 칸타빌레!」"
+
+[[dialogue]]
+speaker_original = "イングリット"
+speaker_translation = "잉그리드"
+original = "「ぐぅううううっ……！！」"
+translation = "「구우우우우읏……!!」"
+
+[[dialogue]]
+speaker_original = "イングリット"
+speaker_translation = "잉그리드"
+original = "「バタッ」"
+translation = "「털썩」"
+
+[[dialogue]]
+speaker_original = "エンジュ"
+speaker_translation = "엔쥬"
+original = "「…………」"
+translation = "「…………」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「…………」"
+translation = "「…………」"
+
+[[dialogue]]
+speaker_original = "エンジュ"
+speaker_translation = "엔쥬"
+original = "「やった……っ！！」"
+translation = "「해냈다……!」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「やりましたわっ！！\u3000あのにっくきイングリット様をぶちのめしてやりましたわ～～～～～～っ！！」"
+translation = "「해냈사옵니다!! 그 얄미운 잉그리드 님을 두들겨패 주었사옵니다~~~~~~앗!!」"
+
+[[dialogue]]
+speaker_original = "イングリット"
+speaker_translation = "잉그리드"
+original = "「フッ」"
+translation = "「훗」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「きゃぁあ～～～～～～～っ！！？\u3000イングリット様が蘇ったでございます！？」"
+translation = "「키야아~~~~~~~앗!!? 잉그리드 님이 되살아났사옵니다!?」"
+
+[[dialogue]]
+speaker_original = "イングリット"
+speaker_translation = "잉그리드"
+original = "「元より死んでなどいない。コラプサーになった時に一度死んではいるがな」"
+translation = "「처음부터 죽지 않았다. 콜랩서가 되었을 때 한 번 죽긴 했지만 말이다」"
+
+[[dialogue]]
+speaker_original = "イングリット"
+speaker_translation = "잉그리드"
+original = "「やるようになったじゃないか。エンジュ、ジュリエッテ」"
+translation = "「제법 하게 되지 않았나. 엔쥬, 줄리에트」"
+
+[[dialogue]]
+speaker_original = "イングリット"
+speaker_translation = "잉그리드"
+original = "「次は１対１で勝負だ。私は腹が減ったから帰る！」"
+translation = "「다음엔 1 대 1로 승부다. 나는 배가 고프니 돌아가겠다!」"
+
+[[dialogue]]
+speaker_original = "エンジュ"
+speaker_translation = "엔쥬"
+original = "「行ってくれたか……ったく、季節外れの嵐みたいなヤツだな」"
+translation = "「가 버린 건가…… 어휴, 철 지난 폭풍 같은 녀석이네」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「このまま続けてたら鬼ヤバでございましたが……わたくし、イングリット様に認められたのですわよね……？」"
+translation = "「이대로 계속했다면 정말 존나 위험했겠사옵니다만…… 저, 잉그리드 님께 인정받은 거 맞지요……?」"
+
+[[dialogue]]
+speaker_original = "エンジュ"
+speaker_translation = "엔쥬"
+original = "「ああ、お前もよくやってくれたよ、ジュリエッテ……ん？\u3000どうした？」"
+translation = "「아아, 너도 잘해 주었어, 줄리에트…… 응? 왜 그래?」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「んんんんんん～～～っ……！」"
+translation = "「음음음음음~~~~~읏……!」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "（いかがですか、わたくしを見限ったお父様、お母様、お姉様方！\u3000あなたの娘は！\u3000妹は！\u3000ここまでやれるようになりましてよ！）"
+translation = "（어떠십니까, 나를 저버린 아버님, 어머님, 언니분들! 당신들의 딸은! 여동생은! 여기까지 해낼 수 있게 되었답니다!）"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「ざまーみろでございますわ～～～～～～っ！！！」"
+translation = "「꼴좋다아아아아아옵니다~~~~~~앗!!!」"
+
+[[dialogue]]
+speaker_original = "エンジュ"
+speaker_translation = "엔쥬"
+original = "「はぁ～～疲れた、疲れた……甘ぁいドーナツが恋しいな……」"
+translation = "「하아~~ 피곤해, 피곤해…… 달콤~한 도넛이 그리운데……」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「わたくしももう限界……明日は全身バッキバキの筋肉痛確定でございます……」"
+translation = "「저도 이제 한계…… 내일은 온몸이 쑤시는 근육통 확정이옵니다……」"
+
+[[dialogue]]
+speaker_original = "メテオラ"
+speaker_translation = "메테오라"
+original = "「おかえり、エンジュー！\u3000キュイジーヌー！」"
+translation = "「어서 와, 엔쥬~! 퀴진~!」"
+
+[[dialogue]]
+speaker_original = "キュイジーヌ"
+speaker_translation = "퀴진"
+original = "「………………」"
+translation = "「………………」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「キュイジーヌちゃんがお先！？\u3000わたくしに『お帰りなさい』はねーでございますか！？」"
+translation = "「퀴진 짱이 먼저!? 저에게 『다녀오셨어요』는 없는 거옵니까!?」"
+
+[[dialogue]]
+speaker_original = "メテオラ"
+speaker_translation = "메테오라"
+original = "「あはは、もちろんおかえりだぞ、ジュリエッテ……おー？\u3000なんか２人ともたくましくなったなー？」"
+translation = "「아하하, 당연히 어서 와지, 줄리에트…… 어라~? 왠지 두 사람 모두 늠름해졌네~?」"
+
+[[dialogue]]
+speaker_original = "エンジュ"
+speaker_translation = "엔쥬"
+original = "「やっぱりわかるか？\u3000ふふん」"
+translation = "「역시 알아채겠어? 후흥」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「もう足手まといとは言わせねーでございますよ！」"
+translation = "「이제 짐덩어리라고는 못 하게 할 거옵니다!」"
+
+[[dialogue]]
+speaker_original = "メテオラ"
+speaker_translation = "메테오라"
+original = "「足手まとい？\u3000ジュリエッテにそんなひどいこと言うヤツがいるのかー！？\u3000ジュリエッテはあたしたちの仲間だぞ！」"
+translation = "「짐덩어리? 줄리에트에게 그런 심한 말을 하는 녀석이 있는 거냐~!? 줄리에트는 우리 동료라고!」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「……ほぇ？」"
+translation = "「……호에?」"
+
+[[dialogue]]
+speaker_original = "メテオラ"
+speaker_translation = "메테오라"
+original = "「ジュリエッテのおかげで、お腹いっぱい食べられるからな！\u3000お腹ペコペコだとふにゃふにゃになっちゃうぞ！」"
+translation = "「줄리에트 덕분에, 배불리 먹을 수 있으니까! 배가 고프면 흐물흐물해져 버린다고!」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「飯炊き係としてでございますか！？」"
+translation = "「밥짓기 담당으로서 말입니까!?」"
+
+[[dialogue]]
+speaker_original = "エンジュ"
+speaker_translation = "엔쥬"
+original = "「あー……飯炊き係じゃ不満かもしれないけどさ」"
+translation = "「아~…… 밥짓기 담당이라 불만일지도 모르지만 말이야」"
+
+[[dialogue]]
+speaker_original = "エンジュ"
+speaker_translation = "엔쥬"
+original = "「お前は信用できないところはあるけど、なんだかんだで、あたしらの仲間なんだよ。嘘のつけないメテオラが言ってんだから間違いない」"
+translation = "「너는 신용할 수 없는 면이 있긴 해도, 어찌됐든, 우리의 동료야. 거짓말을 못 하는 메테오라가 하는 말이니 틀림없어」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「いいえ。わたくしを心から必要としてくださっている、それだけでとっても嬉しいでございます」"
+translation = "「아니요. 저를 진심으로 필요로 해 주신다, 그것만으로도 매우 기쁘옵니다」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「ありがとうでございます、メテオラ様、エンジュ様。わたくしを仲間とおっしゃってくれて」"
+translation = "「고맙사옵니다, 메테오라 님, 엔쥬 님. 저를 동료라고 말해 주셔서」"
+
+[[dialogue]]
+speaker_original = "エンジュ"
+speaker_translation = "엔쥬"
+original = "「あ、あたしは別に……」"
+translation = "「아, 나는 딱히……」"
+
+[[dialogue]]
+speaker_original = "メテオラ"
+speaker_translation = "메테오라"
+original = "「当たり前だろー。ジュリエッテは仲間だ！\u3000ひどいことするヤツがいたら、アタシに言うんだぞ！\u3000ぶっとばしてやるからなー！」"
+translation = "「당연하지~. 줄리에트는 동료다! 심한 짓을 하는 녀석이 있으면, 나한테 말하는 거다! 날려 버려 줄 테니까~!」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「ふふ、その想いには応えなくてはいけませんわね。エンジュ様、メテオラ様、わたくしはここに誓います」"
+translation = "「후후, 그 마음에는 보답해야겠지요. 엔쥬 님, 메테오라 님, 저는 여기에 맹세하옵니다」"
+
+[[dialogue]]
+speaker_original = "エンジュ"
+speaker_translation = "엔쥬"
+original = "「うん？\u3000なんだ、改まって」"
+translation = "「응? 뭐야, 정색하고」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「わたくしは決して、エンジュ様の故郷のような悲劇を起こしたりしません。三界を支配した暁には、領民を守る主となりますわ」"
+translation = ""
+
+[[dialogue]]
+speaker_original = "メテオラ"
+speaker_translation = "메테오라"
+original = "「おおー！\u3000ジュリエッテ、エラくなるんだなー！？」"
+translation = "「오오~! 줄리에트, 훌륭해지는 거냐~!?」"
+
+[[dialogue]]
+speaker_original = "エンジュ"
+speaker_translation = "엔쥬"
+original = "「今のジュリエッテの実力じゃ、三界を制覇するなんて夢のまた夢の、そのまた夢だろうけどな」"
+translation = "「지금 줄리에트의 실력으로는, 삼계를 제패하는 건 꿈의 또 꿈의, 그 또 꿈이겠지만 말이야」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「それは言わない約束でございます！\u3000わたくしの力不足は身に染みて、理解していますけども！\u3000いつかはきっと、必ずや──」"
+translation = "「그건 말하지 않기로 약속했사옵니다! 저의 역량 부족은 뼈저리게, 이해하고 있지만 말입니다! 언젠가는 반드시, 꼭──」"
+
+[[dialogue]]
+speaker_original = "エンジュ"
+speaker_translation = "엔쥬"
+original = "「ま、いいんじゃないか」"
+translation = "「뭐, 괜찮잖아」"
+
+[[dialogue]]
+speaker_original = "エンジュ"
+speaker_translation = "엔쥬"
+original = "「あたしやメテオラの邪魔をするなら許さないけどさ」"
+translation = "「나나 메테오라의 방해를 한다면 용서하지 않겠지만 말이야」"
+
+[[dialogue]]
+speaker_original = "エンジュ"
+speaker_translation = "엔쥬"
+original = "「ちゃんとした領主になるってんなら、まあ……お前の夢物語、手伝ってやらなくも、ないかもな」"
+translation = "「제대로 된 영주가 되겠다는 거라면, 뭐…… 너의 꿈같은 이야기, 도와주지 못할 것도, 없을지도」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「エンジュ様……！」"
+translation = "「엔쥬 님……!」"
+
+[[dialogue]]
+speaker_original = "メテオラ"
+speaker_translation = "메테오라"
+original = "「おー？\u3000よくわかんないけど、エンジュとジュリエッテ、仲良しになったのかー？」"
+translation = "「어라~? 잘 모르겠지만, 엔쥬와 줄리에트, 사이가 좋아진 거냐~?」"
+
+[[dialogue]]
+speaker_original = "エンジュ"
+speaker_translation = "엔쥬"
+original = "「ははっ、そんなんじゃないって」"
+translation = "「하하, 그런 거 아니라니까」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「わたくしとエンジュ様はそんな関係じゃねーでございます♪\u3000ふふっ♪」"
+translation = "「저와 엔쥬 님은 그런 관계가 아니옵니다♪ 후후♪」"
+
+[[dialogue]]
+speaker_original = "メテオラ"
+speaker_translation = "메테오라"
+original = "「笑ってるのに２人は仲良しじゃないのかー？\u3000むつかしーなー……」"
+translation = "「웃고 있는데 두 사람은 사이가 안 좋은 거냐~? 어렵네~……」"
+
+[[dialogue]]
+speaker = "unk"
+original = "首を傾げ、頭上に『？』を浮かべるメテオラを余所に、エンジュとジュリエッテは共に楽しげな笑みを浮かべるのだった。"
+translation = "고개를 갸웃하며, 머리 위에 『?』를 띄우는 메테오라를 뒤로하고, 엔쥬와 줄리에트는 함께 즐거운 미소를 지어 보이는 것이었다."
+

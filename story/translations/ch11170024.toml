@@ -1,0 +1,276 @@
+[[dialogue]]
+speaker = "unk"
+original = "第４話,２人を繋ぐ、１つの輪,P"
+translation = "제4화, 둘을 잇는, 하나의 고리, P"
+
+[[dialogue]]
+speaker_original = "リーナ"
+speaker_translation = "리나"
+original = "「リーナ、お兄ちゃんが大好き！\u3000一番大好きなの！」"
+translation = "「리나, 오빠가 너무 좋아! 제일 좋아해!」"
+
+[[dialogue]]
+speaker_original = "ヴァレリー"
+speaker_translation = "발레리"
+original = "「おや、私とて会長さんへの愛ならば負けるつもりはありませんよ」"
+translation = "「어머, 저 역시 회장님을 향한 사랑이라면 질 생각은 없답니다」"
+
+[[dialogue]]
+speaker_original = "エンジュ"
+speaker_translation = "엔쥬"
+original = "「……何の話してるんだ、お前ら？」"
+translation = "「……무슨 얘기 하는 거냐, 너희들?」"
+
+[[dialogue]]
+speaker_original = "リーナ"
+speaker_translation = "리나"
+original = "「ヴァレリーお姉ちゃんよりリーナの方がお兄ちゃんのこと、大好きだもん！」"
+translation = "「발레리 언니보다 리나가 오빠를 더 좋아한단 말이야!」"
+
+[[dialogue]]
+speaker_original = "ヴァレリー"
+speaker_translation = "발레리"
+original = "「ふふ、私の愛は好きなどという陳腐な言葉では収まりませんね。メチャクチャに壊したくなるこの衝動の言語化は、愛でもまだ足りません」"
+translation = "「후후, 저의 사랑은 좋아한다는 진부한 단어로는 담아낼 수 없지요. 엉망진창으로 부수고 싶어지는 이 충동의 언어화는, 사랑으로도 아직 부족합니다」"
+
+[[dialogue]]
+speaker_original = "リーナ"
+speaker_translation = "리나"
+original = "「リーナだってズタズタにしたいくらい愛してるんだからー！」"
+translation = "「리나도 찢어발기고 싶을 정도로 사랑하니까-!」"
+
+[[dialogue]]
+speaker_original = "エンジュ"
+speaker_translation = "엔쥬"
+original = "「……大丈夫かよ、魔王。厄介な奴に惚れられちまってるよな」"
+translation = "「……괜찮은 거냐, 마왕. 성가신 녀석한테 반해버렸구나」"
+
+[[dialogue]]
+speaker_original = "エンジュ"
+speaker_translation = "엔쥬"
+original = "（こいつらはそんなこと言ってるが、魔王のことを一番好きなのはあたしだ）"
+translation = "（이 녀석들은 그런 소릴 하고 있지만, 마왕을 제일 좋아하는 건 나다）"
+
+[[dialogue]]
+speaker_original = "エンジュ"
+speaker_translation = "엔쥬"
+original = "（自分でも認めるのは恥ずかしいけど……きっとそうだ）"
+translation = "（스스로 인정하는 건 부끄럽지만…… 분명 그래）"
+
+[[dialogue]]
+speaker_original = "エンジュ"
+speaker_translation = "엔쥬"
+original = "（実際、あたしと魔王は、あいつらより良い関係だよな？\u3000ふたりきりで海デートなんてしてないだろ？）"
+translation = "（실제로, 나와 마왕은, 저 녀석들보다 좋은 관계잖아? 둘이서만 바다 데이트 같은 거 안 해봤지?）"
+
+[[dialogue]]
+speaker_original = "エンジュ"
+speaker_translation = "엔쥬"
+original = "（──なんて思ってたら、誰かにかっさらわれちまうかもしれない。魔王はいろんなとこに顔出してるし、いろんなやつと知り合いだし、油断はできない）"
+translation = "（──라고 생각하다가, 누군가에게 낚여채일지도 몰라. 마왕은 여러 곳에 얼굴을 내밀고 있고, 여러 녀석과 아는 사이니까, 방심은 못 해）"
+
+[[dialogue]]
+speaker_original = "エンジュ"
+speaker_translation = "엔쥬"
+original = "（それなら──！）"
+translation = "（그렇다면──!）"
+
+[[dialogue]]
+speaker_original = "エンジュ"
+speaker_translation = "엔쥬"
+original = "「ちょっと出かけてくる！」"
+translation = "「잠깐 나갔다 올게!」"
+
+[[dialogue]]
+speaker_original = "ヴァレリー"
+speaker_translation = "발레리"
+original = "「ええ、行ってらっしゃいませ」"
+translation = "「네, 다녀오세요」"
+
+[[dialogue]]
+speaker_original = "リーナ"
+speaker_translation = "리나"
+original = "「またお土産にドーナツ買ってきてくれたら嬉しいな～♪」"
+translation = "「또 선물로 도넛 사다 주면 좋겠당~♪」"
+
+[[dialogue]]
+speaker = "unk"
+original = "ある日、エンジュから『リゾート結界で会おう』と誘われた。"
+translation = "어느 날, 엔쥬에게서 『리조트 결계에서 만나자』라는 청을 받았다."
+
+[[dialogue]]
+speaker_original = "エンジュ"
+speaker_translation = "엔쥬"
+original = "「よ、よう、魔王」"
+translation = "「여, 여어, 마왕」"
+
+[[dialogue]]
+speaker_original = "エンジュ"
+speaker_translation = "엔쥬"
+original = "「星徒会の仕事が忙しいって聞いてな。たまにはこういうのも悪くないだろ」"
+translation = "「성도회 일이 바쁘다고 들어서 말이지. 가끔은 이런 것도 나쁘지 않잖아」"
+
+[[dialogue]]
+speaker = "unk"
+original = "甘い匂いがするような……"
+translation = "달콤한 냄새가 나는 것 같은……"
+
+[[dialogue]]
+speaker_original = "エンジュ"
+speaker_translation = "엔쥬"
+original = "「疲れた時は甘い物がいいと思ってさ。ドーナツ、作ってみたんだ」"
+translation = "「피곤할 때는 달콤한 게 좋을 것 같아서 말이지. 도넛, 만들어 봤어」"
+
+[[dialogue]]
+speaker = "unk"
+original = "手作りドーナツ！？"
+translation = "수제 도넛!?공"
+
+[[dialogue]]
+speaker = "unk"
+original = "エンジュが！？"
+translation = "엔쥬가!?공"
+
+[[dialogue]]
+speaker_original = "エンジュ"
+speaker_translation = "엔쥬"
+original = "「そんなに驚くことじゃないだろ」"
+translation = "「그렇게 놀랄 일은 아니잖아」"
+
+[[dialogue]]
+speaker_original = "エンジュ"
+speaker_translation = "엔쥬"
+original = "「サランってやつに教えてもらったんだ。シンプルなオールドファッションだけど、作ってみたら思ったより簡単なんだな」"
+translation = "「사란이라는 녀석한테 배웠어. 심플한 올드 패션이지만, 만들어 보니 생각보다 간단하더라고」"
+
+[[dialogue]]
+speaker_original = "エンジュ"
+speaker_translation = "엔쥬"
+original = "「見てくれはお前みたいに上手にできなかったけど、味はまあまあだと思うぞ」"
+translation = "「겉모양은 너처럼 잘 만들진 못했지만, 맛은 그럭저럭이라고 생각해」"
+
+[[dialogue]]
+speaker_original = "エンジュ"
+speaker_translation = "엔쥬"
+original = "「……え、手を怪我してるって？\u3000大したことはない。軽い火傷だよ」"
+translation = "「……에, 손을 다쳤냐고? 별거 아니야. 가벼운 화상이다」"
+
+[[dialogue]]
+speaker_original = "エンジュ"
+speaker_translation = "엔쥬"
+original = "「油が跳ねてさ。まぁ、慣れないことやると、怪我のひとつやふたつは仕方ないよな」"
+translation = "「기름이 튀어서 말이지. 뭐, 익숙하지 않은 짓을 하면, 상처 한두 개쯤은 어쩔 수 없잖아」"
+
+[[dialogue]]
+speaker_original = "エンジュ"
+speaker_translation = "엔쥬"
+original = "「んなことはどうでもいいんだ。せっかくだから食べてみてくれないか？\u3000できたばっかの美味しいうちにさ」"
+translation = "「그런 건 아무래도 좋아. 애써 만들었으니 먹어보지 않겠어? 갓 만든 맛있는 상태일 때 말야」"
+
+[[dialogue]]
+speaker = "unk"
+original = "いただきまーす！"
+translation = "잘 먹겠습니다-!"
+
+[[dialogue]]
+speaker_original = "エンジュ"
+speaker_translation = "엔쥬"
+original = "「ど、どうだ……？」"
+translation = "「어, 어떠냐……?」"
+
+[[dialogue]]
+speaker = "unk"
+original = "甘くて美味しい！"
+translation = "달콤하고 맛있어!"
+
+[[dialogue]]
+speaker_original = "エンジュ"
+speaker_translation = "엔쥬"
+original = "「美味しいか！？\u3000そ、そうか！\u3000良かったぁ……！」"
+translation = "「맛있어!? 그, 그래!? 다행이다……!」"
+
+[[dialogue]]
+speaker_original = "エンジュ"
+speaker_translation = "엔쥬"
+original = "「いやもちろん、ちゃんと味見したし、美味かったけど！\u3000お前とあたしの味覚が同じとも限らないだろ」"
+translation = "「아니 물론, 제대로 맛봤고, 맛있었지만! 너랑 나의 미각이 같다고 할 수는 없잖아」"
+
+[[dialogue]]
+speaker_original = "エンジュ"
+speaker_translation = "엔쥬"
+original = "「はぁぁ……安心したぁ……。なんでだろうな、戦う方が体動かすはずなのに、どっと疲れちまった……」"
+translation = "「하아아…… 안심했다……. 왜일까, 싸울 때가 몸을 더 움직일 텐데, 왈칵 피로가 몰려왔어……」"
+
+[[dialogue]]
+speaker = "unk"
+original = "お疲れ、エンジュ"
+translation = "수고했어, 엔쥬"
+
+[[dialogue]]
+speaker_original = "エンジュ"
+speaker_translation = "엔쥬"
+original = "「はは、あたしがねぎらうつもりだったのに、逆にねぎらわれてどうすんだか……でも、本当に良かったよ……」"
+translation = "「하하, 내가 위로할 생각이었는데, 거꾸로 위로받아서 어쩌자는 건지…… 그래도, 정말 다행이야……」"
+
+[[dialogue]]
+speaker_original = "エンジュ"
+speaker_translation = "엔쥬"
+original = "「あたし、不器用だからさ。気持ちの伝え方ってのが、よくわからないんだ」"
+translation = "「나, 서투르니까 말야. 마음을 전하는 법이라는 걸, 잘 모르겠어」"
+
+[[dialogue]]
+speaker_original = "エンジュ"
+speaker_translation = "엔쥬"
+original = "「メテオラみたいにド直球になれりゃ、いくらか楽なんだろうけど……そう思ってもなかなかできないんだ」"
+translation = "「메테오라처럼 직구로 나갈 수 있다면, 얼마간 편할 텐데…… 그렇게 생각해도 좀처럼 되질 않아」"
+
+[[dialogue]]
+speaker_original = "エンジュ"
+speaker_translation = "엔쥬"
+original = "「だからその、ドーナツ作ってみた。あたしドーナツ好きだし、美味いし……お前とあたしを繋げてくれた特別な食べ物だからさ、その……えっと……」"
+translation = "「그래서 그, 도넛 만들어 봤어. 나 도넛 좋아하고, 맛있고…… 너랑 나를 이어준 특별한 음식이니까 말이지, 그…… 저기……」"
+
+[[dialogue]]
+speaker = "unk"
+original = "好きだよ、エンジュ"
+translation = "좋아해, 엔쥬"
+
+[[dialogue]]
+speaker_original = "エンジュ"
+speaker_translation = "엔쥬"
+original = "「～～～～～～っ！！？」"
+translation = "「～～～～～～읏!!?」"
+
+[[dialogue]]
+speaker_original = "エンジュ"
+speaker_translation = "엔쥬"
+original = "「それ、あたしが言おうと思ってたのに！\u3000ずず、ずるいぞ魔王！」"
+translation = "「그거, 내가 말하려고 했는데! 치, 치사하다 마왕!」"
+
+[[dialogue]]
+speaker_original = "エンジュ"
+speaker_translation = "엔쥬"
+original = "「あたしだってお前のこと好きなんだからな！\u3000ほら食えドーナツ！」"
+translation = "「나도 너 좋아하니까 말야! 자 먹어라 도넛!」"
+
+[[dialogue]]
+speaker = "unk"
+original = "ぶほっ！？"
+translation = "부핫!?공"
+
+[[dialogue]]
+speaker_original = "エンジュ"
+speaker_translation = "엔쥬"
+original = "「お前のこと好きだ！\u3000だからあたしのドーナツ食え～！」"
+translation = "「너 좋아한다! 그러니까 내 도넛 먹어라~!」"
+
+[[dialogue]]
+speaker = "unk"
+original = "顔を真っ赤にして、ドーナツを俺の口に突っ込もうとするエンジュ。"
+translation = "얼굴을 새빨갛게 물들이고, 도넛을 내 입에 쑤셔 넣으려고 하는 엔쥬."
+
+[[dialogue]]
+speaker = "unk"
+original = "俺も反撃して、なぜか２人で好きと言いながらドーナツを食べさせ合うのだった。"
+translation = "나도 반격해서, 어째서인지 둘이서 좋아한다고 말하며 도넛을 서로 먹여주는 것이었다."
+

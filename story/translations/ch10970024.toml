@@ -1,0 +1,362 @@
+[[dialogue]]
+speaker = "unk"
+original = "第４話,ファーストキスは焼きそばソース味,P"
+translation = "제4화, 퍼스트키스는 야키소바 소스 맛"
+
+[[dialogue]]
+speaker_original = "レイラ"
+speaker_translation = "레이라"
+original = "「ジュリエッテ、やっほー！\u3000ここで働いてるって聞いたから、来ちゃった♪」"
+translation = "「줄리에트, 야호! 여기서 일하고 있다고 들어서 와버렸어♪」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「レイラ様！？」"
+translation = "「레이라 님!?」"
+
+[[dialogue]]
+speaker_original = "リップル"
+speaker_translation = "리플"
+original = "「ヘイ！\u3000ラッシャーセー♪」"
+translation = "「헤이! 어서 오세~요♪」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「ヤ、ヤバいでございます！\u3000今すぐ閉店にした方が──」"
+translation = "「위, 위험합니다! 지금 당장 영업 종료하는 편이──」"
+
+[[dialogue]]
+speaker_original = "レイラ"
+speaker_translation = "레이라"
+original = "「ジュリエッテ、とりあえず私の分、焼きそば１０人前もらえる？」"
+translation = "「줄리에트, 일단 내 몫으로 야키소바 10인분 줄래?」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「作ればいいんでございますね、作れば！\u3000少々お待ちくださいませ～っ！」"
+translation = ""
+
+[[dialogue]]
+speaker = "unk"
+original = "俺も手伝うよ！"
+translation = "나도 도울게!"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「ありがとうございますっ！\u3000お野菜が足りなくなりそうなので、キャベツを刻んでくださいませっ！」"
+translation = ""
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「たいへんお待たせしましたでございます！！」"
+translation = "「대단히 오래 기다리셨습니다!!」"
+
+[[dialogue]]
+speaker_original = "レイラ"
+speaker_translation = "레이라"
+original = "「これがジュリエッテの特製焼きそば……いただきまーす！\u3000ひゅごっ……ひゅごっ……うんっ！\u3000うめっ、うめっ……！」"
+translation = "「이게 줄리에트의 특제 야키소바…… 잘 먹겠습니다! 휘곱…… 휘곱…… 응! 맛있어, 맛있어……!」"
+
+[[dialogue]]
+speaker_original = "レイラ"
+speaker_translation = "레이라"
+original = "「ジュリエッテ、５０人前おかわり～♪」"
+translation = "「줄리에트, 50인분 추가~♪」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「ひぃ！？\u3000もう食べたでございますか！？」"
+translation = "「히익!? 벌써 다 드셨습니까!?」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「作っても作っても作っても作っても終わりが見えませんわ～～～～！！\u3000……おや？」"
+translation = ""
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「スパイスが切れてしまいましたわ～～～！！\u3000残念ながらこれでは普通の焼きそばですわ～～～！！」"
+translation = ""
+
+[[dialogue]]
+speaker_original = "レイラ"
+speaker_translation = "레이라"
+original = "「え、なくなっちゃったんだ……もっと食べたかったな～……」"
+translation = "「에, 떨어졌구나…… 더 먹고 싶었는데~……」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「普段作ってる物とさほど変わりませんけども。あの程度の代物でよろしければ基地でもお作りしますわ」"
+translation = ""
+
+[[dialogue]]
+speaker_original = "レイラ"
+speaker_translation = "레이라"
+original = "「あの程度なんて！\u3000すごく美味しかった！\u3000ううん、いつものご飯だって美味しいよ！」"
+translation = "「저 정도라니! 엄청 맛있었어! 아니, 평소의 밥도 맛있어!」"
+
+[[dialogue]]
+speaker_original = "レイラ"
+speaker_translation = "레이라"
+original = "「いつもジュリエッテには感謝してるよ。私だけじゃないよ、みんなだって」"
+translation = "「항상 줄리에트에게 감사하고 있어. 나뿐만 아니야, 모두들 다」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「そうなのでございますか……？\u3000皆様、いつも『まあまあ』とばかり……」"
+translation = "「그러신 거였습니까……? 다들 항상 『그럭저럭』이라고만……」"
+
+[[dialogue]]
+speaker_original = "レイラ"
+speaker_translation = "레이라"
+original = "「褒めるのが下手な子ばかりだから。みんなの『まあまあ』は『美味しい！』だよ」"
+translation = "「칭찬하는 게 서툰 아이들뿐이니까. 모두의 『그럭저럭』은 『맛있어!』야」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「そうでございましたか……ふふ、不器用な方ばかりだと困ってしまうでございますね」"
+translation = ""
+
+[[dialogue]]
+speaker_original = "レイラ"
+speaker_translation = "레이라"
+original = "「ねっ。みんなをまとめるのも大変だよ～」"
+translation = "「그치. 모두를 아우르는 것도 힘들다구~」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "（問題児だらけのコラプサーのボスの座に君臨するのは……わたくしにはまだ荷が重すぎるかもしれませんわね）"
+translation = ""
+
+[[dialogue]]
+speaker = "unk"
+original = "レイラたちを見送り、長いようであっという間な海の家アルバイトの２日間は終わりを告げたのだった。"
+translation = "레이라 일행을 배웅하고 길면서도 눈 깜짝할 사이였던 바다의 집 아르바이트 이틀간은 끝을 고한 것이었다."
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「せっかく海に来たのに、海を満喫する余裕もございませんでしたから、せめて海風をたっぷり浴びて帰るでございます……」"
+translation = "「모처럼 바다에 왔는데 바다를 만끽할 여유도 없었으니까 적어도 바닷바람을 듬뿍 쐬고 돌아갈 것입니다……」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「そういえば……忙しすぎて、自分が作った焼きそばを食べずじまいでございましたわ」"
+translation = ""
+
+[[dialogue]]
+speaker = "unk"
+original = "ちゃんと２人分、確保しといたよ"
+translation = "제대로 2인분 확보해 뒀어"
+
+[[dialogue]]
+speaker = "unk"
+original = "そんなこともあろうかと"
+translation = "그럴 줄 알고"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「まあ。魔王様ってば、ちゃっかりしてるでございます。それでは、失礼して……いただきます♪」"
+translation = "「어머. 마왕님도 참 얌체 같으십니다. 그럼 실례해서…… 잘 먹겠습니다♪」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「ちゅるるるる……うん、我ながら中々でございますね。さ、キュイジーヌちゃんも」"
+translation = ""
+
+[[dialogue]]
+speaker_original = "キュイジーヌ"
+speaker_translation = "퀴진"
+original = "「はぐはぐはぐ」"
+translation = "「우물우물우물」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「魔王様との初めての共同作業でございますね♪」"
+translation = ""
+
+[[dialogue]]
+speaker = "unk"
+original = "ジュリエッテに頼んでよかったよ"
+translation = "줄리에트한테 부탁하길 잘했어"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「お役に立てて、何よりでございました。他ならぬ魔王様の頼み事だったから、お引き受けしましたのよ？」"
+translation = "「도움이 되어 다행이었습니다. 다른 누구도 아닌 마왕님의 부탁이었으니까 받아들인 거라구요?」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「魔王様とご一緒でしたから、大変なお仕事でも──あっ」"
+translation = "「마왕님과 함께였으니까 힘든 일이라도── 앗」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "（わたくし、好きな人の力になれたことに喜びを覚えているのでございますね）"
+translation = "（나, 좋아하는 사람에게 도움이 된 것에 기쁨을 느끼고 있는 것이군요）"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "（わたくしが魔王様に抱いているこの気持ちは……やはり、愛なのでしょう……）"
+translation = "（제가 마왕님께 품고 있는 이 마음은…… 역시 사랑이겠지요……）"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "（というか、夕暮れのビーチに、男女がふたりきり……今、とってもいい雰囲気なのではございませんか！？）"
+translation = "（그나저나 해질녘의 비치에 남녀가 둘이서만…… 지금 엄청 분위기가 좋지 않습니까!?）"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "（こんな絶好のシチュエーションで、何も起こらないはずがなく……！\u3000これは絶対に告白の流れでございますわ！）"
+translation = ""
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "（いつもいつも後ろに控えて、待ってばかりではいけないでございます！\u3000攻めの姿勢を取らなくては！\u3000で、ですが、告白って何を言えばよろしいのですか……！？）"
+translation = "（언제나 언제나 뒤에 비켜서서 기다리기만 해서는 안 됩니다! 공세의 자세를 취해야! 하, 하지만 고백이란 뭘 말하면 좋은 것입니까……!?）"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "（言え！\u3000言うのですわ、ジュリエッテ！\u3000今くらいは素直に！\u3000わたくしの気持ちを、全力で魔王様にぶつけるのですわ～～～っ！）"
+translation = ""
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「へぁ、あっ、あの、ま、魔王様？\u3000ほ、本日はお日柄もよく……」"
+translation = "「헤아, 아, 저기, 마, 마왕님? 오, 오늘은 날씨도 좋고……」"
+
+[[dialogue]]
+speaker = "unk"
+original = "ジュリエッテに言いたいことがあるんだ"
+translation = "줄리에트한테 하고 싶은 말이 있어"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「……ほぇ？\u3000わたくしもあるでございますが、魔王様からお先にどうぞ」"
+translation = "「……호에? 저도 있습니다만 마왕님부터 먼저 하세요」"
+
+[[dialogue]]
+speaker = "unk"
+original = "俺と付き合ってほしい"
+translation = "나랑 사귀어 줘"
+
+[[dialogue]]
+speaker = "unk"
+original = "ジュリエッテ、君が好きなんだ"
+translation = "줄리에트, 너를 좋아해"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「ほへ？」"
+translation = "「호헤?」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「ほぇええぇえぇぇぇぇぇ～～～っ！！？」"
+translation = ""
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「ズルいです！\u3000ズルいでございます、魔王様っ！\u3000せっかくわたくしから言おうと思ってましたのに～～～っ！」"
+translation = ""
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「お、お返事は──も、もちろんっ！\u3000ＯＫでございますっ！\u3000二つ返事で喜んでお受けいたしますわ」"
+translation = ""
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「わたくしも、大・大・だぁい好きでございます、魔王様っ♪」"
+translation = ""
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "（あ……魔王様と見つめ合っていると……不思議と体が惹きつけられてしまうでございます……恋人になるとは、こういうことですのね……？）"
+translation = "（아…… 마왕님과 마주 보고 있으면…… 이상하게 몸이 끌려들어가 버립니다…… 연인이 된다는 건 이런 것이군요……?）"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「あ、あの……魔王様……？\u3000キ、キスしても、よろしいでございますか……？」"
+translation = "「아, 저기…… 마왕님……? 키, 키스해도 괜찮겠습니까……?」"
+
+[[dialogue]]
+speaker = "unk"
+original = "喜んで"
+translation = "기꺼이"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「それでは、失礼して……はぁ……ん、んぅ……ちゅっ……ちゅ、ちゅっ……♪」"
+translation = "「그러면 실례해서…… 하아…… 응, 으응…… 쪽…… 쪽, 쪽……♪」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「えへへ……♪\u3000キス、してしまいましたわ……♪」"
+translation = ""
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「わたくし、ファーストキスはレモンの味と聞いていたでございますけど……焼きそばソース味だなんてムードぶち壊しですわね……ふふ」"
+translation = ""
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「あの……おかわり、いただいても？」"
+translation = "「저기…… 한 번 더 받아도?」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "（ごめんなさい。キュイジーヌちゃんは、あっち向いててくださいまし）"
+translation = "（죄송해요. 퀴진 양은 저쪽을 보고 있어 주세요）"
+
+[[dialogue]]
+speaker_original = "キュイジーヌ"
+speaker_translation = "퀴진"
+original = "「………………プイッ」"
+translation = "「………………홱」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「んん……ちゅ<emoji=heart04>」"
+translation = "「으응…… 쪽<emoji=heart04>」"
+

@@ -1,0 +1,261 @@
+[[dialogue]]
+speaker = "unk"
+original = "『<ruby>ＸＥＬＯＳ<rt>ゼロス</rt></ruby>』という大いなる脅威が去り、世界に平和が訪れたといえども、人に害を及ぼすモンスターたちが絶えることはなかった。"
+translation = ""
+
+[[dialogue]]
+speaker = "unk"
+original = "かつて星騎士と敵対関係にあったコラプサーの面々も、ネビュラ<ruby>麾下<rt>きか</rt></ruby>として、魔界に出現したモンスターの対処にあたっていた。"
+translation = "한때 성기사와 적대 관계에 있던 콜랩서의 면면도, 네뷸라 휘하로서, 마계에 출현한 몬스터의 처리를 담당하고 있었다."
+
+[[dialogue]]
+speaker_original = "イングリット"
+speaker_translation = "잉그리드"
+original = "「雑魚の相手など面倒だが──この私の視界に入ったからには１匹たりとも逃がしはしない。片っ端から斬り捨ててやる！」"
+translation = "「피라미 상대 따위 귀찮지만── 이 나의 시야에 들어온 이상 한 마리도 놓치지 않겠다. 하나부터 열까지 전부 베어 버려 주마!」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「頑張ってくださいまし、イングリット様～～♪」"
+translation = "「힘내시옵소서, 잉그리드 님~~♪」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "（はぁ～～……何故、わたくしとイングリット様がまたペアを組まされているのでございますか……）"
+translation = "（하아~~…… 어째서, 저와 잉그리드 님이 또 페어를 짜고 있는 것이옵니까……）"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "（ま、戦闘は血気盛んな狂戦士にお任せして、わたくしは高みの見物など──）"
+translation = "（뭐, 전투는 혈기 왕성한 광전사에게 맡겨두고, 저는 구경이나──）"
+
+[[dialogue]]
+speaker_original = "イグニック"
+speaker_translation = "이그닉"
+original = "「イィィィー！」"
+translation = "「이이이이-!」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「きゃああぁっ！？」"
+translation = "「꺄아아아앗!?」"
+
+[[dialogue]]
+speaker_original = "イングリット"
+speaker_translation = "잉그리드"
+original = "「む。弱いクセに逃げ足だけは速いヤツだ。ジュリエッテ、そっちに１匹行ったぞ」"
+translation = "「흠. 약한 주제에 도망치는 발만 빠른 녀석이군. 줄리에트, 그쪽에 한 마리 갔다」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「１匹たりとも逃がさないと言ったばかりではありませんの！\u3000バ、バレットダンス！」"
+translation = "「한 마리도 놓치지 않겠다고 방금 말하지 않으셨사옵니까! 발, 발렛 댄스!」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「わたくしの銃弾がまるで効いてねーでございます！？」"
+translation = "「저의 총알이 전혀 먹히지 않는 것이옵니까!?」"
+
+[[dialogue]]
+speaker_original = "イングリット"
+speaker_translation = "잉그리드"
+original = "「こんな雑魚相手に何をしている。フッ！」"
+translation = "「이런 피라미 상대로 뭘 하고 있는 거냐. 훗!」"
+
+[[dialogue]]
+speaker_original = "イグニック"
+speaker_translation = "이그닉"
+original = "「ギュワァーーーッ！」"
+translation = "「규와아아아앗!」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「き、危機一髪……助かりましたわ……」"
+translation = "「위, 위기일발…… 살았습니다……」"
+
+[[dialogue]]
+speaker_original = "イングリット"
+speaker_translation = "잉그리드"
+original = "「邪魔だ。私の足を引っ張るだけなら、おとなしく隅で丸くなってろ」"
+translation = "「방해된다. 내 발목을 잡을 바에야, 얌전히 구석에서 웅크리고이나 있어라」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「そ、そのような言い方──」"
+translation = "「그, 그런 말투──」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「──いいえ、そうですわね。わたくしのようなクソ雑魚ナメクジは、お邪魔にならないよう、もぞもぞうごめいてるのがお似合いでございます……」"
+translation = "「──아니요, 그렇사옵니다. 저 같은 개좆밥 민달팽이는, 방해가 되지 않도록 꿈틀꿈틀 거리고 있는 게 어울리는 것이옵니다……」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「はぁ……なんとか五体満足で……基地に帰れましたわ……」"
+translation = "「하아…… 어떻게든 사지 멀쩡하게…… 기지로 돌아왔습니다……」"
+
+[[dialogue]]
+speaker_original = "イングリット"
+speaker_translation = "잉그리드"
+original = "「目をつむっても勝てる雑魚だっただろうに。ジュリエッテ貴様、それほど弱くなったか？」"
+translation = "「눈을 감아도 이길 피라미였을 텐데. 줄리에트 네놈, 그 정도로 약해진 거냐?」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「わたくしは元よりコラプサー最弱。ブラックホールとのリンクが弱くなれば、こうなるのも必然というものですわ」"
+translation = "「저는 원래부터 콜랩서 최약체. 블랙홀과의 링크가 약해지면, 이렇게 되는 것도 당연한 것이옵니다」"
+
+[[dialogue]]
+speaker_original = "イングリット"
+speaker_translation = "잉그리드"
+original = "「自ら弱いと吹聴するなど、貴様は恥というものを知らないのか」"
+translation = "「스스로 약하다고 떠벌리다니, 네놈은 수치라는 것을 모르는 거냐」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「イングリット様には言われたくないでございます。虚勢を張ったところで変わらぬ事実を、真っ向から受け止めているだけですわ」"
+translation = "「잉그리드 님에게 들을 소리는 아닌 것이옵니다. 허세를 부려봤자 변하지 않는 사실을 정면으로 받아들이고 있을 뿐입니다」"
+
+[[dialogue]]
+speaker_original = "イングリット"
+speaker_translation = "잉그리드"
+original = "「フン、つまらんやつだ。ところで腹が減ったぞ。飯だ飯」"
+translation = "「흥, 지루한 녀석이군. 그나저나 배가 고프다. 밥이다 밥」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「用意できておりますので、少々お待ちくださいませ」"
+translation = "「준비되어 있으니, 잠시만 기다려 주시옵소서」"
+
+[[dialogue]]
+speaker = "unk"
+original = "ジュリエッテが用意した食事を平らげると、イングリットは何も言わずに出ていった。"
+translation = "줄리에트가 준비한 식사를 해치우자, 잉그리드는 아무 말도 없이 나가 버렸다."
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「……………………」"
+translation = "「……………………」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「ムッキィイイィィィィィィィィ～～～～ッッッ！！！」"
+translation = "「묵키이이이이이이이이이~~~~쯧쯧쯧!!!」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「クソ雑魚ナメクジだなんて、恥ずかしいに決まっております！\u3000みじめでございます！\u3000わたくしだって好きでヨワヨワじゃねーでございます！」"
+translation = "「개좆밥 민달팽이라니, 창피한 게 당연하지 않습니까! 비참하옵니다! 저라고 좋아서 허접한 게 아니란 말이옵니다!」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "（守護星であるブラックホールとのリンクが弱くなってからは、本日のように野良のモンスターにすら後れを取る始末）"
+translation = "（수호성인 블랙홀과의 링크가 약해지고 나서는, 오늘처럼 야생 몬스터에게조차 뒤처지는 실정）"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "（できるだけ自分の力を使うことなく、他人様の力を利用して成り上がるのがわたくしのモットーですけれども……）"
+translation = "（가능한 한 자신의 힘을 쓰지 않고, 남의 힘을 이용해 출세하는 것이 저의 모토입니다만……）"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "（とはいえ、とはいえでございます！\u3000さすがにこの弱さのままではヤバいですわ……激ヤバでございますわ……！）"
+translation = "（그렇다 치더라도, 그렇다 치더라도 이옵니다! 역시 이 약함 그대로는 위험합니다…… 개위험한 것이옵니다……!）"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "（三界を我が物にするという大いなる目標のためにも、もうちょっとくらいは戦えるようにならなくてはいけません！）"
+translation = "（삼계를 나의 것으로 만들겠다는 커다란 목표를 위해서라도, 조금 정도는 더 싸울 수 있게 되어야만 합니다!）"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "（しかし、このような情けない身の上……誰に相談すればよろしいものでしょう……イングリット様は論外、ヴァレリー様は身の危険を感じますし……）"
+translation = "（하지만, 이런 한심한 신세…… 누구에게 상담하면 좋을까요…… 잉그리드 님은 논외, 발레리 님은 신상의 위험을 느끼고……）"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "（そもそもコラプサーは当てになる方がおりませんわ！\u3000人格破綻者と社会不適合者の集まりですもの！）"
+translation = "（애초에 콜랩서는 의지할 만한 분이 안 계십니다! 인격 파탄자와 사회 부적응자 집단인걸요!）"
+
+[[dialogue]]
+speaker_original = "ツェツィーリエ"
+speaker_translation = "체칠리에"
+original = "「おやや～？\u3000ジュリエッテ、なにやらお悩みのようだね。そんなジュリエッテに朗報だ！\u3000いいものがあるよん♪」"
+translation = "「어라라~? 줄리에트, 무슨 고민이라도 있는 모양이네. 그런 줄리에트에게 희소식이야! 좋은 게 있다고~♪」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「わたくしまだ何も言っておりませんわ！？」"
+translation = "「저 아직 아무것도 말하지 않았습니다만!?」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「ですがいいところに来てくださいました。朗報とは何でございますか？」"
+translation = "「하지만 좋은 타이밍에 와주셨습니다. 희소식이란 무엇입니까?」"
+
+[[dialogue]]
+speaker_original = "ツェツィーリエ"
+speaker_translation = "체칠리에"
+original = "「それはね～──」"
+translation = "「그건 말이지~──」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「…………」"
+translation = "「…………」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「ジュリエッテ水着フォーム！！\u3000大・変・身！！\u3000でございますわ～～～っ！！」"
+translation = ""
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「や、やりました！\u3000これが皆様も身にまとっていた人工戦闘服、水着フォーム！」"
+translation = "「해, 해냈습니다! 이것이 여러분도 착용하고 계시던 인공 전투복, 수영복 폼!」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「お、おお……確かに今までに感じたことのない、力の芽吹きのようなものを感じますわ。これならパワーアップ間違いなし！\u3000邪魔なモンスターも木っ端微塵でございます！」"
+translation = "「오, 오오…… 확실히 지금까지 느껴본 적 없는, 힘의 싹이 트는 듯한 느낌이 듭니다. 이것이라면 파워업 틀림없음! 방해되는 몬스터도 산산조각입니다!」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「ですが……」"
+translation = "「하지만……」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「ハレンチですわ～～～～～～～～～～～っ！！！」"
+translation = ""
+

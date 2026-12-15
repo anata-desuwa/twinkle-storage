@@ -1,0 +1,246 @@
+[[dialogue]]
+speaker_original = "エンジュ"
+speaker_translation = "엔쥬"
+original = "「マジでデッカいな……ずいぶんと食いでのあるディナーになったもんだ」"
+translation = "「진짜 크네…… 엄청나게 먹을 보람이 있는 디너가 되었구만」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「レイラ様ならおひとりでもペロリでしょうが、わたくしたちには十分すぎる量でございますね」"
+translation = "「레이라 님이라면 혼자서도 꿀꺽하시겠지만, 저희에게는 차고 넘치는 양이옵니다」"
+
+[[dialogue]]
+speaker_original = "エンジュ"
+speaker_translation = "엔쥬"
+original = "「でも見た目はグロいわりに、捌いたら綺麗な白身で美味そうじゃないか」"
+translation = "「하지만 겉보기는 징그러운 것에 비해, 손질해 놓으니 깨끗한 흰살이라 맛있어 보이잖아」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「では調理はわたくしが……といっても、大した調理器具もありませんし、シンプルにたき火で焼きましょう」"
+translation = "「그럼 조리는 제가…… 라고 해도, 대단한 조리 도구도 없고, 심플하게 장작불에 굽지요」"
+
+[[dialogue]]
+speaker_original = "エンジュ"
+speaker_translation = "엔쥬"
+original = "「ウチじゃ料理はいつもジュリエッテの担当だよな。料理、好きなのか？」"
+translation = "「우리 집에서는 요리는 항상 줄리에트 담당이었지. 요리, 좋아하는 거냐?」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「好きか嫌いかで言えば、嫌いでございますね。人が作ってくれるご飯が一番美味ですわ」"
+translation = "「좋아하는지 싫어하는지로 말하자면, 싫어하옵니다. 남이 해 주는 밥이 제일 맛있사옵니다」"
+
+[[dialogue]]
+speaker_original = "エンジュ"
+speaker_translation = "엔쥬"
+original = "「嫌いなのかよ」"
+translation = "「싫어하는 거냐」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「生きるためには、やらないわけにいきませんでしたから」"
+translation = "「살기 위해서는, 하지 않을 수 없었으니까요」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「繰り返すうちに、人並みには上達しましたわ。それなりに才があったのでしょうね。少なくとも戦闘と比べたら」"
+translation = "「반복하는 사이에, 남들만큼은 실력이 늘었사옵니다. 나름대로 재능이 있었던 거겠지요. 적어도 전투와 비교하면 말입니다」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「さて、味付けは海水から取ったお塩をパラパラ～～……ひと暴れした後ですし、<ruby>塩味<rt>えんみ</rt></ruby>を少し利かせましょう」"
+translation = "「자, 간은 바닷물에서 얻은 소금을 솔솔~~…… 한탕 뛴 후이기도 하니, 소금기를 조금 더 치지요」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「これにて完成でございます！\u3000名付けて！\u3000『ジュリエッテ特製サメの塩焼き\u3000～きまぐれ海藻を添えて～』ですわ～～！」"
+translation = ""
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「たき火で香ばしく炙り、天然の塩をまぶし、腕によりをかけましたわ。お召し上がりくださいませ。お口に合えば幸いでございます」"
+translation = "「장작불로 고소하게 부르고, 천연 소금을 흩뿌려, 솜씨를 발휘했사옵니다. 드셔 보십시오. 입에 맞으시면 다행이옵니다」"
+
+[[dialogue]]
+speaker_original = "エンジュ"
+speaker_translation = "엔쥬"
+original = "「おう、見た目は美味そうじゃないか。いただきます……あむっ。んっ。んんっ」"
+translation = "「오, 겉보기엔 맛있어 보이잖아. 잘 먹겠습니다…… 냠. 흠. 흠흠」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「いかがでしょう……？」"
+translation = "「어떠신지요……?」"
+
+[[dialogue]]
+speaker_original = "エンジュ"
+speaker_translation = "엔쥬"
+original = "「歯ごたえも弾力がスゴくて、ちょっと大味だな。でも、うん、悪くないぞ」"
+translation = "「씹는 맛도 탄력이 엄청나서, 살짝 싱겁긴 하네. 하지만, 응, 나쁘지 않아」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「ほっ……そうでございますか」"
+translation = "「휴…… 그러신가요」"
+
+[[dialogue]]
+speaker_original = "エンジュ"
+speaker_translation = "엔쥬"
+original = "「自分で焼いたんだし、ジュリエッテも食えよ。あたし１人じゃ食いきれないし。熱いうちにさ」"
+translation = "「자기가 구운 거니까, 줄리에트도 먹어라. 나 혼자서는 다 못 먹으니까. 식기 전에 말이야」"
+
+[[dialogue]]
+speaker_original = "エンジュ"
+speaker_translation = "엔쥬"
+original = "「あっ、もしかして、あたしに毒見をやらせたんじゃないだろうな？」"
+translation = "「앗, 혹시, 나한테 기미를 하게 한 건 아니겠지?」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「いえいえ、前衛で危険に晒されていたのはエンジュ様ですし、先に召しあがっていただくべきかと思ったまでで！」"
+translation = "「아니아니, 전방에서 위험에 노출되어 계셨던 건 엔쥬 님이시니, 먼저 드셔야 한다고 생각했을 뿐이옵니다!」"
+
+[[dialogue]]
+speaker_original = "エンジュ"
+speaker_translation = "엔쥬"
+original = "「やっぱり毒見させただろー！」"
+translation = "「역시 기미하게 한 거잖아!」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「それでは害がないことが確認できたところで、わたくしもいただきます。あむっ、んっ、んんんっ」"
+translation = "「그러면 해가 없다는 것이 확인된 참이니, 저도 잘 먹겠사옵니다. 냠, 흠, 흠흠흠」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「確かにムッチムチと、ガムのようなすっごい弾力で……ですが、噛みしめる度にお味が出てきて……なかなか悪くないでございますね」"
+translation = "「확실히 쫄깃쫄깃하고, 껌 같은 엄청난 탄력이라…… 하지만, 씹을 때마다 맛이 우러나와서…… 제법 나쁘지 않사옵니다」"
+
+[[dialogue]]
+speaker_original = "エンジュ"
+speaker_translation = "엔쥬"
+original = "「ああ、慣れてくるとわりとクセになる味っていうか、塩加減も絶妙で美味いよ」"
+translation = "「아아, 익숙해지면 의외로 중독성 있는 맛이라고 할까, 소금 간도 절묘해서 맛있어」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「さ、キュイジーヌちゃんも。美味しいでございますか？」"
+translation = "「자, 퀴진 짱도. 맛있사옵니까?」"
+
+[[dialogue]]
+speaker_original = "キュイジーヌ"
+speaker_translation = "퀴진"
+original = "「はぐはぐはぐはぐ」"
+translation = "「우걱우걱우걱우걱」"
+
+[[dialogue]]
+speaker_original = "エンジュ"
+speaker_translation = "엔쥬"
+original = "「キュイジーヌ、小さいクセしてよく食うよな。相変わらず、何考えてるかわかんないヤツ」"
+translation = "「퀴진, 조그마한 주제에 잘 먹네. 여전히, 무슨 생각을 하는지 알 수 없는 녀석」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「ふふ、いっぱい食べて、大きくなってくださいませ」"
+translation = "「후후, 많이 먹고, 크게 자라나시옵소서」"
+
+[[dialogue]]
+speaker_original = "エンジュ"
+speaker_translation = "엔쥬"
+original = "「でもよく考えると、このサメ、リゾート結界のだから本当に人を食べるわけじゃないんだよな」"
+translation = "「하지만 잘 생각해 보면, 이 상어, 리조트 결계의 것이니까 진짜 사람을 먹는 건 아니잖아」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「さっきは生きるか死ぬかみたいな雰囲気でございましたね」"
+translation = "「아까는 살았느냐 죽었느냐 같은 분위기였사옵니다」"
+
+[[dialogue]]
+speaker_original = "エンジュ"
+speaker_translation = "엔쥬"
+original = "「ついマジになっちまって恥ずかしい……けど、訓練ならそのくらいの方がちょうどいいか」"
+translation = "「그만 진심이 되어 버려서 창피하네…… 그래도, 훈련이라면 그 정도가 딱 좋을지도」"
+
+[[dialogue]]
+speaker_original = "エンジュ"
+speaker_translation = "엔쥬"
+original = "「水着戦闘服も使いこなせるようになったことだし、あたしらの特訓もこれでおしまいってとこかな」"
+translation = "「수영복 전투복도 쓸 수 있게 되었고, 우리 특훈도 이걸로 끝이라는 거려나」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「そうでございますね。エンジュ様と共に過ごすお時間……最初はどうなるかと思いましたが、終わってみれば意外にも素敵な想い出に──」"
+translation = "「그렇사옵니다. 엔쥬 님과 함께 보낸 시간…… 처음엔 어떻게 될까 싶었습니다만, 지나고 보니 뜻밖에도 멋진 추억으로──」"
+
+[[dialogue]]
+speaker_original = "エンジュ"
+speaker_translation = "엔쥬"
+original = "「──ッ！？\u3000ジュリエッテ、避けろっ！」"
+translation = "「──읏!? 줄리에트, 피해!」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「ほえっ！？\u3000今度はなんですのっ！？」"
+translation = "「호에!? 이번엔 무엇이옵니까!?」"
+
+[[dialogue]]
+speaker_original = "イングリット"
+speaker_translation = "잉그리드"
+original = "「ほう、それが貴様らの水着フォームか」"
+translation = "「호오, 그것이 네놈들의 수영복 폼인가」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「神出鬼没のイングリット様っ！？\u3000いきなり何しやがるでございますか！？」"
+translation = "「신출귀몰한 잉그리드 님!? 갑자기 무슨 짓을 하시는 거옵니까!?」"
+
+[[dialogue]]
+speaker_original = "エンジュ"
+speaker_translation = "엔쥬"
+original = "「ったく……せっかくありつけた飯くらいゆっくり食わせてくれよな」"
+translation = "「어휴…… 어렵사리 구한 밥 정도는 천천히 먹게 해 달라고」"
+
+[[dialogue]]
+speaker_original = "イングリット"
+speaker_translation = "잉그리드"
+original = "「貴様らが海で訓練していると聞いたのでな。その力、私が試してやる」"
+translation = "「네놈들이 바다에서 훈련하고 있다고 들어서 말이지. 그 힘, 내가 시험해 주마」"
+
+[[dialogue]]
+speaker_original = "イングリット"
+speaker_translation = "잉그리드"
+original = "「強くなったのならば、私と戦え。私を楽しませろ！」"
+translation = "「강해졌다면, 나와 싸워라. 나를 즐겁게 해 봐라!」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「ふふんっ！\u3000この前までのわたくしとは、一味も二味も違うでございます！」"
+translation = "「후흥! 요 전까지의 저와는, 한참 다르옵니다!」"
+
+[[dialogue]]
+speaker_original = "エンジュ"
+speaker_translation = "엔쥬"
+original = "「食後にひと暴れしたかったとこだ！\u3000今度こそブッ倒して、足元に転がしてやる！」"
+translation = "「식후에 한탕 뛰고 싶던 차다! 이번에야말로 꺾어 버리고, 발밑에 굴려 주마!」"
+

@@ -1,0 +1,724 @@
+[[dialogue]]
+speaker = "unk"
+original = "見渡す限り、水平線の彼方まで人影はない。"
+translation = "둘러보는 한 지평선 저편까지 사람의 모습은 없다."
+
+[[dialogue]]
+speaker = "unk"
+original = "まるで貸し切りのように、ジュリエッテとビーチでふたりっきり。"
+translation = "마치 빌린 것처럼 줄리에트와 비치에서 단 둘이서만."
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「ふたりっきり……で、ございますね<emoji=heart04>」"
+translation = "「단둘이서…… 이군요<emoji=heart04>」"
+
+[[dialogue]]
+speaker = "unk"
+original = "俺の横に寄り添って座るジュリエッテは恥ずかしそうに縮こまりながらも──"
+translation = "내 옆에 바짝 붙어 앉은 줄리에트는 부끄러운 듯이 몸을 웅크리면서도──"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "（ふっふっふ……）"
+translation = "（후후후……）"
+
+[[dialogue]]
+speaker = "unk"
+original = "よからぬことを企んでいるような顔つきをしていた。"
+translation = "흉계를 꾸미고 있는 듯한 표정을 지었다."
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "（魔王様と男女の関係となってしばらく。幾度も肌を重ねて参りましたし、ハレンチな行為にも慣れてきましたけども……）"
+translation = "（마왕님과 남녀의 관계가 된 지 얼마간. 몇 번이고 살을 겹쳐 왔고, 파렴치한 행위에도 익숙해졌습니다만……）"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "（いつもいつも主導権を握られてしまい、わたくしは何もできずに流されるがまま）"
+translation = "（언제나 언제나 주도권을 빼앗겨 버려서, 저는 아무것도 못 하고 흘러가는 대로）"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "（魔王様にしていただくのは、とても心地よく、とても幸せですけども……このままではいけねーでございます！）"
+translation = "（마왕님이 해주시는 것은 매우 기분 좋고, 매우 행복합니다만…… 이대로는 안 되겠는 거입니다!）"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "（やがて世界を牛耳るわたくしの──いわば、これは前哨戦。わたくしが主導権を握り、今日こそ魔王様の全てをわたくしの虜にするでございます！）"
+translation = "（머지않아 세계를 쥐락펴락할 저의── 말하자면, 이것은 전초전. 제가 주도권을 쥐고, 오늘이야말로 마왕님의 모든 것을 저의 포로로 만드는 거입니다!）"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「えいっ！」"
+translation = "「에잇!」"
+
+[[dialogue]]
+speaker = "unk"
+original = "突然、ジュリエッテは両手で俺の胸板を押す。"
+translation = "갑자기 줄리에트는 양손으로 내 가슴팍을 판다."
+
+[[dialogue]]
+speaker_original = "クロト"
+speaker_translation = "쿠로토"
+original = "「…………？」"
+translation = "「…………?」"
+
+[[dialogue]]
+speaker = "unk"
+original = "相撲のツッパリだろうか。しかしジュリエッテの突きでは、俺の体はビクとも動かなかった。"
+translation = "씨름의 밀치기일까. 하지만 줄리에트의 지르기로는 내 몸은 꼼짝도 하지 않았다."
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「えいっ！\u3000えいっ！\u3000ぐぬぬぬ……お倒れっ！\u3000くださいませっ！」"
+translation = ""
+
+[[dialogue]]
+speaker = "unk"
+original = "体重をかけてはいるのだろうけど、ジュリエッテの非力かつ軽い体躯では俺を押し倒すには至らない。"
+translation = "체중을 싣고는 있겠지만, 줄리에트의 비력하고 가벼운 체구로는 나를 밀어뜨리기에는 이르지 못한다."
+
+[[dialogue]]
+speaker = "unk"
+original = "だけどここは空気を読んで倒れてあげよう。"
+translation = "하지만 여기는 분위기를 읽고 쓰러져 주자."
+
+[[dialogue]]
+speaker_original = "クロト"
+speaker_translation = "쿠로토"
+original = "「う、うわぁ～～」"
+translation = "「우, 우와아～～」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「はぁ、ふぅ……やっと……押し倒せたでございます……」"
+translation = "「하아, 후우…… 겨우…… 밀어뜨린 거입니다……」"
+
+[[dialogue]]
+speaker = "unk"
+original = "押し倒すだけで息を切らしたジュリエッテは、俺の方にお尻を向けて股間に跨る。"
+translation = "밀어뜨리는 것만으로 숨을 헐떡인 줄리에트는, 내 쪽에 엉덩이를 향하고 가랑이에 올라탄다."
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「うふふ、おち○ちんを大きくしているのは先ほどからバレバレ……わたくしと交わりたくてたまらないでございますね？」"
+translation = "「우후후, 자지를 크게 만들고 있는 건 아까부터 뻔히 다 보이는…… 저와 교합하고 싶어서 견딜 수 없는 거이지요?」"
+
+[[dialogue]]
+speaker = "unk"
+original = "最愛の彼女に普段は見せない水着姿で寄り添われたら、ムラっときてしまうのは彼氏として当然の反応だ。"
+translation = "최애인 그녀가 평소에는 보여주지 않는 수영복 차림으로 다가와 준다면, 꼴려버리는 건 남자친구로서 당연한 반응이다."
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「はぁ、カチカチで蒸れ蒸れのが、アソコに当たっちゃってるでございます……ホントはお外でするなんて絶対にいけませんけども……」"
+translation = "「하아, 딱딱하고 푹 젖은 게, 소중한 곳에 닿아 버리는 거입니다…… 사실은 밖에서 하다니 절대로 안 됩니다만……」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「わたくしたちを見張っているのは、お天道様だけでございます……<emoji=heart04>\u3000愛し合いましょう？」"
+translation = "「저희를 감시하고 있는 건, 하느님뿐인 거입니다……<emoji=heart04> 사랑을 나누어볼까요?」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「はぁ、んっ、ふぅ……わたくしのアソコと擦れているだけですのに、おち○ちんがビクビク脈打ってるでございます……<emoji=heart04>」"
+translation = "「하아, 응, 후우…… 저의 소중한 곳과 비벼지고 있을 뿐인데, 자지가 펄떡펄떡 맥동하고 있는 거입니다……<emoji=heart04>」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「ふふ……こうやって、擦るだけでも、果ててしまいそうですわね？」"
+translation = "「후후…… 이렇게, 비비는 것만으로도, 끝나버릴 것 같으시네요?」"
+
+[[dialogue]]
+speaker_original = "クロト"
+speaker_translation = "쿠로토"
+original = "「ああ、ジュリエッテのお尻の穴まで丸見えだから……ヒクヒクしてて、すごくえっちだね」"
+translation = "「아아, 줄리에트의 똥구멍까지 훤히 보이니까…… 씰룩거려서, 엄청 엣치하네」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「あ、穴──ひぁあぁっ！？」"
+translation = "「아, 구멍── 히아아앗!?」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "（そ、そうでございますっ！\u3000この体勢だと、わたくしのお尻っ……不浄の穴まで丸見えに……淑女としてあるまじき格好でございます～～っ！）"
+translation = ""
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "（で、ですが、ここで恥ずかしがって、冷静さを失ってしまうようでは、魔王様を虜にするなど、夢のまた夢っ……！）"
+translation = ""
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「そ、そ、そうでございましょう？\u3000オ、オトナの女は、お尻までえっちなのでございますっ……！」"
+translation = ""
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「んぅ、んんっ！？\u3000おち○ちん、ますます大きくなっているような……？\u3000なんだか大きすぎではございません！？」"
+translation = ""
+
+[[dialogue]]
+speaker_original = "クロト"
+speaker_translation = "쿠로토"
+original = "「外でするのが刺激的すぎて興奮してるからかな……？」"
+translation = "「밖에서 하는 게 너무 자극적이라 흥분한 걸지도……?」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「お外に興奮するなんて、あなた様は、お変態でございますのね……！？」"
+translation = "「밖에서 흥분하다니, 당신은 변태이신 거군요……!?」"
+
+[[dialogue]]
+speaker_original = "クロト"
+speaker_translation = "쿠로토"
+original = "「そういうジュリエッテだって、いつもよりおま○こほぐれてトロトロだよ？」"
+translation = "「그런 줄리에트야말로, 평소보다 보지 풀려서 녹아내리고 있잖아?」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「わ、わたくしはお変態ではねーです……！\u3000むぅぅ……とっとと黙らせてやるでございますっ……！」"
+translation = ""
+
+[[dialogue]]
+speaker = "unk"
+original = "俺の股間に跨ったジュリエッテが腰をくねらせ、ペニスと秘部を摩擦させる。"
+translation = "내 가랑이에 올라탄 줄리에트가 허리를 뒤틀어, 자지와 비부를 마찰시킨다."
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「はぁ、はっ、はぅふ……んぁ、おち○ちん、アソコに食い込んで……入れる前から、すごい存在感でございますよ……？\u3000はぁ、あっ、んぅくっ……！？」"
+translation = "「하아, 하읏, 하우후…… 응아, 자지, 소중한 곳에 파고들어서…… 넣기 전부터, 엄청난 존재감인 거이에요……? 하아, 아, 응윽……!?」"
+
+[[dialogue]]
+speaker = "unk"
+original = "ペニスがゆっくりと割れ目をこじ開け、愛液を滴らせる小さな膣穴へと潜り込もうとする。"
+translation = "자지가 천천히 갈라진 틈을 비집고 들어가, 애액을 떨어뜨리는 작은 질 구멍으로 파고들려 한다."
+
+[[dialogue]]
+speaker = "unk"
+original = "俺は動くことなく、いつになく積極的なジュリエッテに任せることにした。"
+translation = "나는 움직이지 않고, 평소와 달리 적극적인 줄리에트에게 맡기기로 했다."
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「んぅ、先っぽ、引っかかりましたわっ……<emoji=heart04>\u3000お、おち○ちん、このまま入れてしまうで、ございますねっ……んぅ、ふっ、んぅくぅうぅぅぅっ……<emoji=heart04>」"
+translation = ""
+
+[[dialogue]]
+speaker = "unk"
+original = "甘く、鼻にかかった切ない吐息を漏らしながら、ジュリエッテは圧をかけて、腰を沈めていく。"
+translation = "달콤하고, 콧소리가 섞인 애절한 한숨을 내쉬면서, 줄리에트는 압력을 가해, 허리를 침하시켜 간다."
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「んふぁ、はぁ、んぁ、あっはぁあぁぁぁっ……<emoji=heart04>」"
+translation = "「응후아, 하아, 응아, 아하아아아앗……<emoji=heart04>」"
+
+[[dialogue]]
+speaker = "unk"
+original = "きついながらもぬるぬるにぬかるんだ膣を貫き、ペニスがジュリエッテの中に埋まる。"
+translation = "조이면서도 미끈미끈 질퍽거리는 질을 꿰뚫고, 자지가 줄리에트의 안에 묻힌다."
+
+[[dialogue]]
+speaker = "unk"
+original = "元より俺のペニスが根元まで入らないくらい、浅めなジュリエッテの膣だけれど、体位のせいか、いつも以上に入りきっていない。"
+translation = "원래 내 자지가 뿌리까지 들어가지 않을 정도로, 얕은 줄리에트의 질이지만, 체위 탓인지, 평소 이상으로 다 들어가지 않고 있다."
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「はっ、は、入りまひた、わ……<emoji=heart04>\u3000おち○ちん、アソコの中に、ずっぷりぃぃ……んぅうぅぅっ<emoji=heart04>」"
+translation = "「하잇, 하, 들어갔사옵, 니다……<emoji=heart04> 자지, 소중한 곳 안에, 푹욱…… 응으으윽<emoji=heart04>」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「これ、絶対、いつもよりおっきいれす……おま○こ、広がっちゃってまふわぁ……<emoji=heart04>」"
+translation = "「이거, 절대, 평소보다 크네여…… 보지, 넓어져 버려요오……<emoji=heart04>」"
+
+[[dialogue]]
+speaker = "unk"
+original = "怒張したペニスで小さな体を押し広げられながらも、ジュリエッテはうっとりと蕩けるような声を漏らす。"
+translation = "발기한 자지로 작은 몸을 벌려지면서도, 줄리에트는 황홀하게 녹아내리는 듯한 목소리를 내뱁는다."
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「ど、どうで、ございますかっ……わたくしの、アソコっ……<emoji=heart04>\u3000きもち、いいですかぁ……？」"
+translation = ""
+
+[[dialogue]]
+speaker_original = "クロト"
+speaker_translation = "쿠로토"
+original = "「ジュリエッテの膣内キツキツで、すごい締め付けだ……青姦で興奮してるんだ？」"
+translation = "「줄리에트의 질 내부 꽉 조여서, 엄청난 조임이야…… 야외 플레이라 흥분한 거야?」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「はぁ、はぅ、ぁんっ……あっ、あおかん……？」"
+translation = ""
+
+[[dialogue]]
+speaker_original = "クロト"
+speaker_translation = "쿠로토"
+original = "「外でエッチすることだよ。ジュリエッテも変態なんだね」"
+translation = "「밖에서 에치하는 거야. 줄리에트도 변태구나」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「ち、違いますわっ！\u3000んぁっ<emoji=heart04>\u3000あなた様のが大きくなりすぎだから──んぅくっ！？\u3000んぅ、おち○ちんっ、いつもと違うところに、当たっへぇ……<emoji=heart04>」"
+translation = ""
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "（いけません……いけねーでございますっ……このままじゃいつもみたいに、おち○ちんに負けて……きもちよくさせられるだけで、終わってしまいますっ……<emoji=heart04>）"
+translation = ""
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "（わたくしが、動いて……魔王様を屈服させなきゃ……意味がねーのですっ……<emoji=heart04>\u3000おま○こっ、きもちよくなってちゃ、ダメダメなのですわぁ……<emoji=heart04>）"
+translation = ""
+
+[[dialogue]]
+speaker = "unk"
+original = "今にも倒れ込んでしまいそうだったジュリエッテだが、踏ん張るように体を支え、懸命に腰を上下にピストンさせる。"
+translation = ""
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「はぁ、はっ、はひっ……んぁ、あっ、あっあっあぁっ……<emoji=heart04>\u3000あなた様のおち○ちん、ぴったりくっついて、離れてくれませんの……<emoji=heart04>」"
+translation = "「하아, 하읏, 하힛…… 응아, 아, 아아아앗……<emoji=heart04> 당신의 자지, 딱 붙어서, 떨어져 주지 않는 거이에요……<emoji=heart04>」"
+
+[[dialogue]]
+speaker_original = "クロト"
+speaker_translation = "쿠로토"
+original = "「くっ……ジュリエッテが離してくれないんだよ」"
+translation = "「웋…… 줄리에트가 안 떼어주는 거잖아」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "（魔王様を、一方的に気持ちよくさせるはずなのにぃ……わたくしのおま○こ、気持ちよくなりすぎちゃうでございますっ……<emoji=heart04>）"
+translation = ""
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「んぁっ……はぁっ……んぁ、ああぁっ<emoji=heart04>\u3000ふぁあぁんっ<emoji=heart04>\u3000んんっ……んんんぅっ<emoji=heart04>\u3000わたくしの、中っ……おち○ちんでいっぱぁい……<emoji=heart04>」"
+translation = ""
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「はぁうっ……<emoji=heart04>\u3000はしたない声、勝手に、出ちゃっ……ふひぁあぁっ<emoji=heart04>\u3000んぁっ……我慢っ……我慢できませんのっ……はぅっ、んぁあぁぁんっ……<emoji=heart04>」"
+translation = ""
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「んくっ……<emoji=heart04>\u3000性の快楽にっ、んんーっ<emoji=heart04>\u3000おち○ちんに、溺れてしまうなんてっ、淑女にあるまじき、んぁあぁっ<emoji=heart04>」"
+translation = ""
+
+[[dialogue]]
+speaker = "unk"
+original = "自分をたしなめるような言葉を吐きながらも、ジュリエッテの体はすっかり覚えてしまった快感に悶え、自分の感じる場所を探るような動きへと変化していた。"
+translation = "자신을 타이르는 듯한 말을 토해내면서도, 줄리에트의 몸은 완전히 기억해 버린 쾌감에 몸부림치며, 자신이 느끼는 곳을 탐색하는 듯한 움직임으로 변화하고 있었다."
+
+[[dialogue]]
+speaker_original = "クロト"
+speaker_translation = "쿠로토"
+original = "「いやらしく腰が動いてるよ、ジュリエッテ」"
+translation = "「야하게 허리가 움직이고 있어, 줄리에트」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「んやぁ、あまり言わないでくださいまへっ<emoji=heart04>\u3000はぁ、はひっ、わたくしの体が、わたくしのものではないみたいにぃっ<emoji=heart04>」"
+translation = "「응야아, 너무 말하지 말아 주세요오<emoji=heart04> 하아, 하힛, 저의 몸이, 저의 것이 아닌 것처럼잇<emoji=heart04>」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「腰が、勝手にっ、動いてしまいますのぉ<emoji=heart04>\u3000はしたないですのに、ぐりぐりするの、止まりませんのっ……<emoji=heart04>\u3000はぁ、あっ、はぁ、んんんっ<emoji=heart04>」"
+translation = ""
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「はぁ、んぁ、奥っ、おま○この一番奥が切ないでございますっ……<emoji=heart04>\u3000もっと、深いとこっ、おま○こほじほじぃ……<emoji=heart04>」"
+translation = ""
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「んぁっ！？\u3000あっ、ここ、ここですわっ<emoji=heart04>\u3000ぞりぞりぃって擦れて、おち○ちん、奥までっ、届いてっ<emoji=heart04>\u3000んぁあぁぁ、ほっ、んぉ、おぅうぅぅんっ<emoji=heart04>」"
+translation = ""
+
+[[dialogue]]
+speaker = "unk"
+original = "どうやらペニスが一番気持ちよく擦れて、膣奥まで届く角度と動かし方を探し当てたらしい。"
+translation = "아무래도 자지가 가장 기분 좋게 비벼져서, 질 안쪽까지 닿는 각도와 움직이는 법을 찾아낸 모양이다."
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「んぅうぅっ<emoji=heart04>\u3000はぅ、んぉ、んぃいぃいぃっ！？！<emoji=heart04><emoji=heart04>」"
+translation = "「응으으읏<emoji=heart04> 하우, 응오, 응이이이잇!?!<emoji=heart04><emoji=heart04>」"
+
+[[dialogue]]
+speaker = "unk"
+original = "するとジュリエッテの腰振りが激しくなり、嬌声もさらに激しくなった。"
+translation = "그러자 줄리에트의 허리 흔들기가 격렬해졌고, 교성도 더욱 격렬해졌다."
+
+[[dialogue]]
+speaker_original = "クロト"
+speaker_translation = "쿠로토"
+original = "「お嬢様が出しちゃいけない声が出てるよ」"
+translation = "「아가씨가 내면 안 되는 목소리가 나오고 있어」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「らって、ここ、ここっ、はぁ、はひっ、んぅうぅぅんっ<emoji=heart04>\u3000おなかの奥っ、ぐりぐり潰れて、頭まで、きもちいいのがびりびりぃって<emoji=heart04>」"
+translation = ""
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「はぁ、はっ、はひぃっ<emoji=heart04>\u3000んぁ、あっ、あんっ<emoji=heart04>\u3000きもぢ、いっ、きもちいいれすわぁっ……<emoji=heart04>」"
+translation = ""
+
+[[dialogue]]
+speaker = "unk"
+original = "尖端がゴツッ、ゴツッ、とジュリエッテの最奥を一突きする度、彼女の体が昂っていくのが性器の濡れと締まりとなって伝わってくる。"
+translation = "귀두 끝이 툭, 툭, 하고 줄리에트의 최심부를 찌를 때마다, 그녀의 몸이 달아오르는 것이 성기의 젖음과 조임이 되어 전해져 온다."
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「はぁっ……好きっ……好きっ、だいしゅきれすわぁ……<emoji=heart04>\u3000あなた様のおち○ちんでかき回すのっ、きもちよくて、しゅきぃっ……<emoji=heart04>」"
+translation = ""
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「んぉっ、ひとりできもちよくなってては、いけませんのにぃっ……わたくしがリードしないと、いけませんのにぃ……<emoji=heart04>」"
+translation = ""
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「こんな、んぁ、はぁんっ<emoji=heart04>\u3000ひとりよがりに腰を振ってたら、セックスじゃなくっ──ぉぅふっ<emoji=heart04>\u3000ほとんど自慰行為ではありませんのぉ……<emoji=heart04>」"
+translation = ""
+
+[[dialogue]]
+speaker_original = "クロト"
+speaker_translation = "쿠로토"
+original = "「生ち○ちん使ってのオナニー、そんなに気持ちいいんだ？\u3000ジュリエッテもすっかりいやらしい子になっちゃったね」"
+translation = "「생자지 써서 하는 자위, 그렇게 기분 좋아? 줄리에트도 완전히 야한 아이가 되어버렸네」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「やぁんっ！\u3000い、言わないでくださいませっ……！\u3000んひぃ、はっ、恥ずかし……おち○ちんオナニーで、先に、イッてしまうなんて、はしたなさすぎますっ<emoji=heart04>」"
+translation = ""
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「あなた様を気持ちよくしなくては、いけませんのにっ、んぉんっ<emoji=heart04>\u3000おま○こっ、おま○こっ、だめ、がまんっ、できなく、なっちゃうでございますっ<emoji=heart04>」"
+translation = ""
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「はぁ、んぉ、わたくひ、ばっかりぃ……<emoji=heart04>\u3000あなた様のこと、きもちよく、できてますかっ……？\u3000わたくひのおま○こ、きもひいいれすかぁっ？<emoji=heart04>」"
+translation = ""
+
+[[dialogue]]
+speaker_original = "クロト"
+speaker_translation = "쿠로토"
+original = "「ああっ、心配しなくてもジュリエッテの膣内、アツくて、キツくて、すごくきもちいいよ」"
+translation = "「아아, 걱정하지 않아도 줄리에트의 질 내부, 뜨겁고, 조여서, 엄청 기분 좋아」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「はぁ、はっ、んあぁんっ、良かったれふっ<emoji=heart04>\u3000ちゃんと、きもちよくできてるでございますねっ<emoji=heart04>\u3000わたくしのおま○こっ、だめだめではないのれすねっ<emoji=heart04>」"
+translation = ""
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「でもっ、んんんっ<emoji=heart04>\u3000このままじゃっ、先に果ててっ、しまいますっ<emoji=heart04>\u3000あなた様のおち○ちんでっ<emoji=heart04>\u3000身勝手にっ、イッてしまうでございますぅっ<emoji=heart04>」"
+translation = ""
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「んぁあぁんっ<emoji=heart04>\u3000ぉんっ、んぅ、あぁあぁんっ<emoji=heart04>\u3000ダメっ<emoji=heart04>\u3000イッて、イッてしまいますわっ<emoji=heart04>\u3000わたくしばかり、よくなっててはいけましぇんのにぃっ<emoji=heart04>」"
+translation = ""
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「んぉう、おっ、おぅんっ<emoji=heart04>\u3000おち○ちん膨らんで、どくんどくんしてっ<emoji=heart04>\u3000んんっ<emoji=heart04>\u3000お射精ぴゅっぴゅ、してしまいますのっ！？」"
+translation = ""
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「んぅっ、ふふっ<emoji=heart04>\u3000精子っ、このまま出してしまいますのねっ<emoji=heart04>\u3000はぁっ、膣内になんて、好きな人にしかしちゃいけませんのにぃ<emoji=heart04>」"
+translation = ""
+
+[[dialogue]]
+speaker_original = "クロト"
+speaker_translation = "쿠로토"
+original = "「つまり、俺だけの特権だよね？」"
+translation = "「즉, 나만의 특권이란 거지?」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「はぅんっ<emoji=heart04>\u3000そうっ、あなた様だけの特別でございますっ……<emoji=heart04>\u3000中出しなんて、あなた様にしかさせてあげませんからっ<emoji=heart04>」"
+translation = ""
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「はぁっ、欲ひい、欲ひいれすぅっ……ぉんっ、あなた様の精子……赤ちゃんのお汁っ<emoji=heart04>\u3000んっ、出ひてっ、出ひてっ、あなた様の温もり、感じさせてくださいませっ<emoji=heart04>」"
+translation = ""
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "（魔王様の赤ちゃんを孕めば、既成事実完成っ……わたくしの野望も、大きく前進──）"
+translation = ""
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "（──いいえ、そんなのどうでも構わねーでございますっ<emoji=heart04>\u3000わたくしの体が、魔王様に愛されたがって……愛する方の赤ちゃんを欲しがってるでございますっ<emoji=heart04><emoji=heart04>）"
+translation = ""
+
+[[dialogue]]
+speaker_original = "クロト"
+speaker_translation = "쿠로토"
+original = "「ジュリエッテ、このまま、膣内にっ……！」"
+translation = ""
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「はひっ<emoji=heart04>\u3000構いませんわっ、出ひて、出ひてくらさいましっ<emoji=heart04>\u3000わたくしのお腹の奥にっ<emoji=heart04>\u3000たっぷり、たぁっぷり、お射精してくらさいませっ<emoji=heart04>」"
+translation = ""
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「んぉっ、出されたらっ、わたくひもっ、果てますっ……イキまふからぁっ<emoji=heart04>\u3000んぉんっ<emoji=heart04>\u3000おま○こっ、おま○こにくださいませっ……<emoji=heart04>」"
+translation = ""
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「どぴゅどぴゅどぴゅって、おま○こにっ、あなた様の精子っ感じさせてくださいまへっ<emoji=heart04>\u3000わたくしを、ママにしてくださいまへぇっ<emoji=heart04><emoji=heart04>」"
+translation = ""
+
+[[dialogue]]
+speaker = "unk"
+original = "ジュリエッテが腰を振り乱して射精をねだる度、精液を搾り取ろうと膣圧がより強まる。"
+translation = "줄리에트가 허리를 난잡하게 흔들며 사정을 애원할 때마다, 정액을 쥐어짜 내려고 질압이 더욱 강해진다."
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「んぁあぁっ！？\u3000おち○ちん、膣内でおっきくぅっ……！？\u3000おち○ちんイッてしまいそうですのね？\u3000わたくしの膣内に、お精子っ、出してくださいますのねっ<emoji=heart04>」"
+translation = ""
+
+[[dialogue]]
+speaker = "unk"
+original = "快感の限界を超え、熱くたぎる精液が出口を求めて尿道を駆け上がっていく。"
+translation = "쾌감의 한계를 넘어, 뜨겁게 끓어오르는 정액이 출구를 찾아 요도를 달려 올라간다."
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「はっ、はひっ、わたくひもっ、おち○ちんっ、あなた様のおち○ちんで、イってしまいますのっ<emoji=heart04>\u3000んぉ、んぅんんんん～～っ<emoji=heart04>」"
+translation = ""
+
+[[dialogue]]
+speaker = "unk"
+original = "迫りくる猛烈な射精衝動。最大限に昂るギリギリまで、ジュリエッテの可愛いお尻を掴んで堪えた。"
+translation = "밀려오는 맹렬한 사정 충동. 최대한 달아오르는 아슬아슬한 순간까지, 줄리에트의 귀여운 엉덩이를 잡고 참았다."
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「んぃ、ひっ、ひぅっ、おち○ちんっ、おち○ちんっ膨らんでますのっ<emoji=heart04>\u3000出ますのねっ<emoji=heart04>」"
+translation = ""
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「ほっ、おぁっ、くらさいっ、くらさいまひっ<emoji=heart04>\u3000子宮に、お精子っ<emoji=heart04>\u3000たくさん、出ひてっ<emoji=heart04>\u3000ちょうらい、ちょうらぁいっ<emoji=heart04>」"
+translation = ""
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「んぁっ<emoji=heart04>\u3000あっ、はひっ、あっあっあっああぁっ<emoji=heart04>\u3000おぐっ、ぉぐぅうぅんっ<emoji=heart04>\u3000ほぁ、はっ、ぉうぅうぅんっ<emoji=heart04><emoji=heart04>」"
+translation = ""
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「ひぅ、ンうぅぅっ──イッちゃ、あっ、イク、イクっイクイクイクイックぅうぅうぅぅぅぅぅっ<emoji=heart04><emoji=heart04><emoji=heart04>」"
+translation = "「히우, 응으으으읏── 가버, 아, 싸, 싸앗 쌀거야쌀거야쌀거야아아아아아앗<emoji=heart04><emoji=heart04><emoji=heart04>」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「んおぉんぅっ！？<emoji=heart04><emoji=heart04>\u3000ぁ、んぁああぁああぁあぁぁぁぁ～～っ<emoji=heart04><emoji=heart04><emoji=heart04>」"
+translation = "「응오앙읏!?<emoji=heart04><emoji=heart04> 아, 응아아아아아아아아아아～～읏<emoji=heart04><emoji=heart04><emoji=heart04>」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「あなた様の精子っ、どびゅっ、どびゅっ、どびゅうぅって<emoji=heart04>\u3000んぉ、ふぁあぁっ、おっ、ぁおぉおぉんっ<emoji=heart04><emoji=heart04>」"
+translation = ""
+
+[[dialogue]]
+speaker = "unk"
+original = "密着したペニスが大きく脈打ち、子宮内に精を注ぐ度、ジュリエッテは名家のお嬢様とは思えない獣じみた喘ぎを漏らす。"
+translation = "밀착된 자지가 크게 맥동하며, 자궁 내에 정을 쏟아부을 때마다, 줄리에트는 명가 아가씨라고는 믿을 수 없는 짐승 같은 교성을 내뱉는다."
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「ふひゅっ、ひゅご、ひゅごいれすぅっ<emoji=heart04>\u3000おち○ちんっおち○ちんっ<emoji=heart04>\u3000お腹の、中でっ、暴れてまふっ<emoji=heart04>」"
+translation = ""
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「はっ、はひっ<emoji=heart04>\u3000なかっ、なかにいっぱい、いっぱいっ、赤ちゃんの素っ、出されちゃって、まふわぁっ……<emoji=heart04>」"
+translation = ""
+
+[[dialogue]]
+speaker = "unk"
+original = "ジュリエッテのお尻を両手で掴みつつ、全身を駆け巡る電撃にも似た快感に溺れる。"
+translation = "줄리에트의 엉덩이를 양손으로 움켜쥔 채, 전신을 내달리는 전율과도 같은 쾌감에 빠져든다."
+
+[[dialogue]]
+speaker = "unk"
+original = "睾丸に詰まっていた子種を子宮で受け止める度、愛しい彼女は全身を歓喜に震わせた。"
+translation = "고환에 차 있던 씨앗을 자궁으로 받아낼 때마다, 사랑스러운 그녀는 전신을 환희에 떨었다."
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「はぁっ、はっ、はぁ、ふぁあぁんっ……<emoji=heart04>\u3000おち○ちん、やっとおとなしくなったでございます……お射精は、落ち着きまして……？」"
+translation = ""
+
+[[dialogue]]
+speaker_original = "クロト"
+speaker_translation = "쿠로토"
+original = "「はぁ、はぁっ……うん……全部、出たかな……」"
+translation = "「하아, 하아…… 응…… 전부, 나왔으려나……」"
+
+[[dialogue]]
+speaker = "unk"
+original = "一瞬だったような、はたまた、永遠に続くようにすら思えた射精の時間がようやく収まる。"
+translation = "찰나였던 것 같기도, 혹은 영원히 계속될 것처럼까지 느껴졌던 사정 시간이 겨우 잦아든다."
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「ふふ……いくらなんでも出しすぎでございます<emoji=heart04>\u3000わたくしのお腹の奥、あなた様の欲望の熱で満たされてますわ……<emoji=heart04>」"
+translation = "「후후…… 아무리 그래도 너무 많이 내셨거입니다<emoji=heart04> 저의 배 안쪽, 당신의 욕망의 열로 채워져 있어요……<emoji=heart04>」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「はふぅん……<emoji=heart04>\u3000愛する方が、わたくしの体で、満たされてくださるのって……とっても嬉しいものでございますね……<emoji=heart04>」"
+translation = "「하후웅……<emoji=heart04> 사랑하는 분이, 저의 몸으로, 채워져 주시는 건…… 너무나 기쁜 거입니다……<emoji=heart04>」"
+
+[[dialogue]]
+speaker = "unk"
+original = "満足いくまで吐き出して硬さを失ったペニスは、大量の粘液をまといながら、ずるりとジュリエッテの膣穴から抜け出た。"
+translation = "만족할 때까지 쏟아내어 단단함을 잃은 자지는, 대량의 점액을 뒤집어쓴 채, 스르륵 줄리에트의 질 구멍에서 빠져나왔다."
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「はぁふ……せっかく、たんまりと出していただいたのに……中から零れちゃってるでございます……」"
+translation = "「하아후…… 모처럼, 잔뜩 내주셨는데…… 안에서 넘쳐흘러 버리는 거입니다……」"
+
+[[dialogue]]
+speaker = "unk"
+original = "ジュリエッテの言葉通り、膣穴から濃厚な白濁が溢れ出る。"
+translation = "줄리에트의 말대로, 질 구멍에서 농후한 백탁액이 흘러나온다."
+
+[[dialogue]]
+speaker = "unk"
+original = "本当に屋外でセックスして、思いっきり中出ししてしまったのだと実感が沸き、得も言われぬ興奮に全身が震えた。"
+translation = "정말로 야외에서 섹스해서, 마음껏 질내사정을 해버렸다는 실감이 밀려와, 말로 표현할 수 없는 흥분에 전신이 떨렸다."
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「もう……お天道様の下であなた様と快楽を共にするだなんて……はしたないことこの上なしでございます……」"
+translation = "「정말이지…… 하느님 아래에서 당신과 쾌락을 함께하다니…… 추잡하기 짝이 없는 거입니다……」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「手を繋いだのも、水着を見せたのも、キスをしたのも、もちろん、体を交えたのも、全てあなた様だけ……」"
+translation = "「손을 잡은 것도, 수영복을 보여준 것도, 키스를 한 것도, 물론, 몸을 겹친 것도, 전부 당신뿐……」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「初恋に全てを捧げられただなんて……わたくし、無上の幸せでございます<emoji=heart04>」"
+translation = "「첫사랑에 모든 것을 바칠 수 있었다니…… 저, 무상의 행복인 거입니다<emoji=heart04>」"
+
+[[dialogue]]
+speaker_original = "ジュリエッテ"
+speaker_translation = "줄리엣타"
+original = "「これからも愛し合いましょうね、愛しいあなた様<emoji=heart04>」"
+translation = "「앞으로도 사랑을 나눠요, 사랑하는 당신<emoji=heart04>」"
+
